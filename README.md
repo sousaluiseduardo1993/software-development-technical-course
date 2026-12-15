@@ -1,3 +1,5 @@
+<div align="center">
+
 # Técnico em Desenvolvimento de Sistemas · Senac DF
 
 **Luis Eduardo de Sousa** · Taguatinga, Distrito Federal · 2025–2026
@@ -7,6 +9,8 @@
 Este acervo reúne os exercícios e projetos que desenvolvi ao longo de 1.200 horas de formação em Taguatinga, no Distrito Federal. O percurso começa com documentação e lógica de programação e chega ao **Saúde e Bem-Estar**, projeto integrador com duas edições web.
 
 [Projetos em destaque](#projetos-em-destaque) · [Grade curricular](#grade-curricular) · [Pastas por tema](#pastas-por-tema) · [Sistemas completos](#sistemas-completos) · [Como executar](#como-executar) · [Formação](#formação)
+
+</div>
 
 ## Projetos em destaque
 
