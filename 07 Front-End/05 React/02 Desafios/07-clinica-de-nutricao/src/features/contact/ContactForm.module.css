@@ -1,0 +1,48 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  border: var(--surface-border);
+  background: var(--gradient-surface-base);
+  box-shadow: var(--shadow-panel);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: var(--surface-hairline);
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--surface-glow);
+  opacity: 0.65;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.card :global(.MuiFormControlLabel-root) {
+  align-items: flex-start;
+  margin-left: 0;
+}
+
+.card :global(.MuiFormControlLabel-label) {
+  padding-top: 2px;
+}
+
+.submitButton {
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .submitButton {
+    width: fit-content;
+  }
+}

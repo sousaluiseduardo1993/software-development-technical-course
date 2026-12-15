@@ -1,0 +1,11 @@
+.title {
+  margin: 0 0 var(--space-4);
+  color: var(--color-title);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}

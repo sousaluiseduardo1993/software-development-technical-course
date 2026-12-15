@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifact": "AuditReport",
+  "runId": "run_1776342870344_0b1nc2",
+  "generatedAt": "2026-04-16T12:41:09.379Z",
+  "report": {
+    "typescriptErrors": 0,
+    "lintWarnings": 0,
+    "heavyComponents": [
+      "src/features/account/pages/AccountPage.tsx",
+      "src/features/admin/components/AdminUsersTab.tsx",
+      "src/features/admin/pages/AdminPage.tsx",
+      "src/features/agenda/pages/AgendaPage.tsx",
+      "src/features/auth/components/forms/LoginForm.tsx",
+      "src/features/dashboard-shell/pages/DashboardLayoutPage.tsx",
+      "src/features/habits/pages/HabitsPage.tsx",
+      "src/features/hydration/components/HydrationStatusCard.tsx",
+      "src/features/marketing/pages/LandingPage.tsx",
+      "src/features/meals/pages/MealsPage.tsx",
+      "src/features/notifications/components/NotificationsListCard.tsx",
+      "src/features/workouts/pages/WorkoutsPage.tsx",
+      "src/shared/auth/AuthProvider.tsx",
+      "src/shared/theme/AppThemeProvider.tsx",
+      "src/shared/ui/dashboard/EntityFormDialog.tsx",
+      "src/shared/ui/public/PublicShell.tsx",
+      "src/shared/ui/system/DataCard.tsx",
+      "src/shared/ui/system/ResponsiveTable.tsx"
+    ],
+    "unnecessaryRerenders": [
+      "src/features/admin/components/AdminUsersTab.tsx:189 prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:202 prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:265 prop instavel \"onSelectedIdsChange\" em <ResponsiveTable> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:269 prop instavel \"renderMobileCard\" em <ResponsiveTable> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:313 prop instavel \"direction\" em <ActionBar> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:316 prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:323 prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:330 prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:337 prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "src/features/admin/components/AdminUsersTab.tsx:344 prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "src/features/auth/components/forms/LoginForm.tsx:107 prop instavel \"direction\" em <AppStack> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:110 prop instavel \"alignItems\" em <AppStack> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:115 prop instavel \"onClick\" em <ForgotPasswordButton> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:142 prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:153 prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:161 prop instavel \"onClose\" em <FormDialog> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:165 prop instavel \"dialogProps\" em <FormDialog> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:171 prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=9)",
+      "src/features/auth/components/forms/LoginForm.tsx:200 prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)",
+      "src/shared/ui/dashboard/EntityFormDialog.tsx:90 prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)"
+    ],
+    "invalidUseEffects": [],
+    "apiWithoutProtection": [],
+    "uxStateGaps": [],
+    "layoutBreakpointsIssues": []
+  },
+  "prioritizedByImpact": [
+    {
+      "priority": 1,
+      "area": "Design System Enforcement",
+      "impact": 0,
+      "details": []
+    },
+    {
+      "priority": 2,
+      "area": "Determinismo e Re-render",
+      "impact": 20,
+      "details": [
+        "src/features/admin/components/AdminUsersTab.tsx:189 prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=10)",
+        "src/features/admin/components/AdminUsersTab.tsx:202 prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=10)",
+        "src/features/admin/components/AdminUsersTab.tsx:265 prop instavel \"onSelectedIdsChange\" em <ResponsiveTable> (heuristica, arquivo=10)",
+        "src/features/admin/components/AdminUsersTab.tsx:269 prop instavel \"renderMobileCard\" em <ResponsiveTable> (heuristica, arquivo=10)"
+      ]
+    },
+    {
+      "priority": 3,
+      "area": "Responsividade",
+      "impact": 0,
+      "details": []
+    },
+    {
+      "priority": 4,
+      "area": "Componentes Pesados",
+      "impact": 18,
+      "details": [
+        "src/features/account/pages/AccountPage.tsx",
+        "src/features/admin/components/AdminUsersTab.tsx",
+        "src/features/admin/pages/AdminPage.tsx",
+        "src/features/agenda/pages/AgendaPage.tsx",
+        "src/features/auth/components/forms/LoginForm.tsx",
+        "src/features/dashboard-shell/pages/DashboardLayoutPage.tsx"
+      ]
+    }
+  ],
+  "criticalBlockers": {
+    "invalidUseEffects": 0,
+    "apiWithoutProtection": 0,
+    "uxStateGaps": 0,
+    "layoutBreakpointsIssues": 0
+  }
+}

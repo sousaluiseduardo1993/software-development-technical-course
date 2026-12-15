@@ -1,0 +1,5 @@
+=SE(E(C5>$G$5;D5>$G$5;E5>$G$5);"SIM";"NÃO")
+
+=SE(OU(C5>$G$5;D5>$G$5;E5>$G$5;);"SIM";"NÃO")
+
+=SE(E(F10:F17;E10="SOLTEIRO(a)";);"Grupo 1";SE(E(F10>21;E10="CASADO(a)");

@@ -1,0 +1,50 @@
+.card {
+  position: relative;
+  isolation: isolate;
+  background: var(--gradient-surface-base);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--gradient-info-card-overlay);
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 1px;
+  background: var(--surface-hairline);
+}
+
+.iconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: var(--surface-border);
+  border-radius: 16px;
+  background: var(--gradient-accent-strong);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-primary-dark);
+}
+
+.chip {
+  font-weight: 700;
+}
+
+.description {
+  min-height: 0;
+}
+
+@media (min-width: 900px) {
+  .description {
+    min-height: 76px;
+  }
+}

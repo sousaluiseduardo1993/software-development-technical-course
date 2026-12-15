@@ -1,0 +1,53 @@
+# Dependências e ferramentas locais
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.expo/
+.expo-shared/
+.gradle/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Configurações privadas
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+local.properties
+
+# Saídas de compilação e testes
+dist/
+build/
+out/
+target/
+*.class
+coverage/
+.next/
+.vite/
+*.tsbuildinfo
+.eslintcache
+.turbo/
+playwright-report/
+test-results/
+.vercel/
+
+# Arquivos locais
+*.log
+*.tmp
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.iml

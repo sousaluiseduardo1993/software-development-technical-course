@@ -1,0 +1,11 @@
+export { registrarAutenticacaoDomain } from "#app/container/domains/autenticacao.domain.js";
+export { registrarContaDomain } from "#app/container/domains/conta.domain.js";
+export { registrarNotificacoesDomain } from "#app/container/domains/notificacoes.domain.js";
+export { registrarHabitosDomain } from "#app/container/domains/habitos.domain.js";
+export { registrarRefeicoesDomain } from "#app/container/domains/refeicoes.domain.js";
+export { registrarTreinosDomain } from "#app/container/domains/treinos.domain.js";
+export { registrarHidratacaoDomain } from "#app/container/domains/hidratacao.domain.js";
+export { registrarAgendaDomain } from "#app/container/domains/agenda.domain.js";
+export { registrarExportacaoDomain } from "#app/container/domains/exportacao.domain.js";
+export { registrarAdminDomain } from "#app/container/domains/admin.domain.js";
+export { registrarInternoDomain } from "#app/container/domains/interno.domain.js";

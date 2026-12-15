@@ -1,0 +1,32 @@
+:root {
+  --font-family-base: "Sora", "Segoe UI", "Trebuchet MS", sans-serif;
+
+  --color-bg: #f2f8f5;
+  --color-bg-accent: #d7efe7;
+  --color-surface: #ffffff;
+  --color-surface-soft: #eef6f2;
+  --color-surface-muted: #deeee7;
+  --color-border: #c9ded5;
+  --color-title: #12372d;
+  --color-text: #1f3a33;
+  --color-muted: #537369;
+  --color-primary: #0f766e;
+  --color-primary-strong: #0b5c56;
+  --color-income: #0f766e;
+  --color-expense: #b91c1c;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.7rem;
+  --radius-lg: 1rem;
+
+  --space-1: 0.35rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.4rem;
+  --space-6: 2rem;
+  --space-7: 2.4rem;
+  --space-8: 3rem;
+
+  --shadow-soft: 0 10px 24px -18px rgba(18, 55, 45, 0.55);
+}

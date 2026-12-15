@@ -1,0 +1,18 @@
+{
+  "name": "projeto-12-login-com-selenium",
+  "version": "1.0.0",
+  "description": "Projeto simples de automação de teste usando Selenium WebDriver e ChromeDriver.",
+  "main": "script.js",
+  "scripts": {
+    "test": "node teste.js"
+  },
+  "keywords": [],
+  "author": "Luis",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chromedriver": "^149.0.1",
+    "selenium-webdriver": "^4.44.0"
+  },
+  "devDependencies": {}
+}

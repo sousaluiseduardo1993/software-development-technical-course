@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 40px;
+  --section-grid-margin-mobile: 24px;
+  --section-grid-margin-desktop: 40px;
+  --surface-padding-mobile: 24px;
+  --surface-padding-desktop: 30px;
+  --surface-border-radius: 20px;
+}
+
+body {
+  margin: 0;
+  font-synthesis-weight: none;
+}

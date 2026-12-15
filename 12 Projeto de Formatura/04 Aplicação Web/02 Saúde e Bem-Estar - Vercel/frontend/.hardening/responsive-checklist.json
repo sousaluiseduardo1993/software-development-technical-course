@@ -1,0 +1,1157 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifact": "ResponsiveChecklist",
+  "runId": "manual",
+  "generatedAt": "2026-07-06T13:02:38.542Z",
+  "requiredWidths": [
+    320,
+    768,
+    1024,
+    1440
+  ],
+  "checklist": [
+    {
+      "width": 320,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/320-landing.png",
+        ".hardening/responsive-evidence/320-login.png",
+        ".hardening/responsive-evidence/320-register.png"
+      ],
+      "issues": []
+    },
+    {
+      "width": 768,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/768-landing.png",
+        ".hardening/responsive-evidence/768-login.png",
+        ".hardening/responsive-evidence/768-register.png"
+      ],
+      "issues": []
+    },
+    {
+      "width": 1024,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/1024-landing.png",
+        ".hardening/responsive-evidence/1024-login.png",
+        ".hardening/responsive-evidence/1024-register.png"
+      ],
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/1440-landing.png",
+        ".hardening/responsive-evidence/1440-login.png",
+        ".hardening/responsive-evidence/1440-register.png"
+      ],
+      "issues": []
+    }
+  ],
+  "routeChecks": [
+    {
+      "width": 320,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 320,
+        "viewportHeight": 740,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-1wa8hr8",
+            "left": 67,
+            "right": 239,
+            "clientWidth": 172,
+            "scrollWidth": 179
+          },
+          {
+            "tag": "div",
+            "id": "inicio",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-l14pq2",
+            "left": 0,
+            "right": 320,
+            "clientWidth": 320,
+            "scrollWidth": 480
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-zc4q0i",
+            "left": 16,
+            "right": 304,
+            "clientWidth": 286,
+            "scrollWidth": 376
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation16 MuiDrawer-paper MuiDrawer-paperAnchorLeft css-1vlp113",
+            "left": -262,
+            "right": 0,
+            "clientWidth": 261,
+            "scrollWidth": 261
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-qtq3ix",
+            "left": -254,
+            "right": -9,
+            "clientWidth": 245,
+            "scrollWidth": 245
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-oekyaf",
+            "left": -230,
+            "right": -33,
+            "clientWidth": 197,
+            "scrollWidth": 197
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-9zgolr",
+            "left": -230,
+            "right": -85,
+            "clientWidth": 145,
+            "scrollWidth": 145
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiAvatar-root MuiAvatar-rounded css-qsyfbd",
+            "left": -230,
+            "right": -196,
+            "clientWidth": 32,
+            "scrollWidth": 32
+          },
+          {
+            "tag": "img",
+            "id": "",
+            "className": "MuiAvatar-img css-45do71",
+            "left": -229,
+            "right": -197,
+            "clientWidth": 32,
+            "scrollWidth": 32
+          },
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-vee12",
+            "left": -186,
+            "right": -85,
+            "clientWidth": 101,
+            "scrollWidth": 151
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "className": "MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1j9s0ce",
+            "left": -77,
+            "right": -33,
+            "clientWidth": 42,
+            "scrollWidth": 42
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": -67,
+            "right": -43,
+            "clientWidth": 24,
+            "scrollWidth": 24
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/320-landing.png"
+    },
+    {
+      "width": 320,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 320,
+        "viewportHeight": 740,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-1wa8hr8",
+            "left": 67,
+            "right": 239,
+            "clientWidth": 172,
+            "scrollWidth": 179
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 50,
+            "right": 50,
+            "clientWidth": 0,
+            "scrollWidth": 54
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 50,
+            "right": 50,
+            "clientWidth": 0,
+            "scrollWidth": 52
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 50,
+            "right": 50,
+            "clientWidth": 0,
+            "scrollWidth": 144
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation16 MuiDrawer-paper MuiDrawer-paperAnchorLeft css-1vlp113",
+            "left": -262,
+            "right": 0,
+            "clientWidth": 261,
+            "scrollWidth": 261
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-qtq3ix",
+            "left": -254,
+            "right": -9,
+            "clientWidth": 245,
+            "scrollWidth": 245
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-oekyaf",
+            "left": -230,
+            "right": -33,
+            "clientWidth": 197,
+            "scrollWidth": 197
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-9zgolr",
+            "left": -230,
+            "right": -85,
+            "clientWidth": 145,
+            "scrollWidth": 145
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiAvatar-root MuiAvatar-rounded css-qsyfbd",
+            "left": -230,
+            "right": -196,
+            "clientWidth": 32,
+            "scrollWidth": 32
+          },
+          {
+            "tag": "img",
+            "id": "",
+            "className": "MuiAvatar-img css-45do71",
+            "left": -229,
+            "right": -197,
+            "clientWidth": 32,
+            "scrollWidth": 32
+          },
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-vee12",
+            "left": -186,
+            "right": -85,
+            "clientWidth": 101,
+            "scrollWidth": 151
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "className": "MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1j9s0ce",
+            "left": -77,
+            "right": -33,
+            "clientWidth": 42,
+            "scrollWidth": 42
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.16
+      },
+      "screenshot": ".hardening/responsive-evidence/320-login.png"
+    },
+    {
+      "width": 320,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 320,
+        "viewportHeight": 740,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-1wa8hr8",
+            "left": 67,
+            "right": 239,
+            "clientWidth": 172,
+            "scrollWidth": 179
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 50,
+            "right": 50,
+            "clientWidth": 0,
+            "scrollWidth": 51
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 50,
+            "right": 50,
+            "clientWidth": 0,
+            "scrollWidth": 54
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 50,
+            "right": 50,
+            "clientWidth": 0,
+            "scrollWidth": 52
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation16 MuiDrawer-paper MuiDrawer-paperAnchorLeft css-1vlp113",
+            "left": -262,
+            "right": 0,
+            "clientWidth": 261,
+            "scrollWidth": 261
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-qtq3ix",
+            "left": -254,
+            "right": -9,
+            "clientWidth": 245,
+            "scrollWidth": 245
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-oekyaf",
+            "left": -230,
+            "right": -33,
+            "clientWidth": 197,
+            "scrollWidth": 197
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-9zgolr",
+            "left": -230,
+            "right": -85,
+            "clientWidth": 145,
+            "scrollWidth": 145
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiAvatar-root MuiAvatar-rounded css-qsyfbd",
+            "left": -230,
+            "right": -196,
+            "clientWidth": 32,
+            "scrollWidth": 32
+          },
+          {
+            "tag": "img",
+            "id": "",
+            "className": "MuiAvatar-img css-45do71",
+            "left": -229,
+            "right": -197,
+            "clientWidth": 32,
+            "scrollWidth": 32
+          },
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-vee12",
+            "left": -186,
+            "right": -85,
+            "clientWidth": 101,
+            "scrollWidth": 151
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "className": "MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1j9s0ce",
+            "left": -77,
+            "right": -33,
+            "clientWidth": 42,
+            "scrollWidth": 42
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.16
+      },
+      "screenshot": ".hardening/responsive-evidence/320-register.png"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 768,
+        "viewportHeight": 880,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "div",
+            "id": "inicio",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-l14pq2",
+            "left": 0,
+            "right": 768,
+            "clientWidth": 768,
+            "scrollWidth": 928
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-zc4q0i",
+            "left": 24,
+            "right": 744,
+            "clientWidth": 718,
+            "scrollWidth": 808
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation16 MuiDrawer-paper MuiDrawer-paperAnchorLeft css-1vlp113",
+            "left": -340,
+            "right": 0,
+            "clientWidth": 339,
+            "scrollWidth": 339
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-qtq3ix",
+            "left": -332,
+            "right": -9,
+            "clientWidth": 323,
+            "scrollWidth": 323
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-oekyaf",
+            "left": -308,
+            "right": -33,
+            "clientWidth": 275,
+            "scrollWidth": 275
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-9zgolr",
+            "left": -308,
+            "right": -85,
+            "clientWidth": 223,
+            "scrollWidth": 223
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiAvatar-root MuiAvatar-rounded css-qsyfbd",
+            "left": -308,
+            "right": -272,
+            "clientWidth": 34,
+            "scrollWidth": 34
+          },
+          {
+            "tag": "img",
+            "id": "",
+            "className": "MuiAvatar-img css-45do71",
+            "left": -307,
+            "right": -273,
+            "clientWidth": 34,
+            "scrollWidth": 34
+          },
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-vee12",
+            "left": -262,
+            "right": -85,
+            "clientWidth": 177,
+            "scrollWidth": 179
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "className": "MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1j9s0ce",
+            "left": -77,
+            "right": -33,
+            "clientWidth": 42,
+            "scrollWidth": 42
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": -67,
+            "right": -43,
+            "clientWidth": 24,
+            "scrollWidth": 24
+          },
+          {
+            "tag": "path",
+            "id": "",
+            "className": "",
+            "left": -62,
+            "right": -48,
+            "clientWidth": 0,
+            "scrollWidth": 0
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/768-landing.png"
+    },
+    {
+      "width": 768,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 768,
+        "viewportHeight": 880,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 66,
+            "right": 66,
+            "clientWidth": 0,
+            "scrollWidth": 58
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 66,
+            "right": 66,
+            "clientWidth": 0,
+            "scrollWidth": 56
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 66,
+            "right": 66,
+            "clientWidth": 0,
+            "scrollWidth": 155
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation16 MuiDrawer-paper MuiDrawer-paperAnchorLeft css-1vlp113",
+            "left": -340,
+            "right": 0,
+            "clientWidth": 339,
+            "scrollWidth": 339
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-qtq3ix",
+            "left": -332,
+            "right": -9,
+            "clientWidth": 323,
+            "scrollWidth": 323
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-oekyaf",
+            "left": -308,
+            "right": -33,
+            "clientWidth": 275,
+            "scrollWidth": 275
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-9zgolr",
+            "left": -308,
+            "right": -85,
+            "clientWidth": 223,
+            "scrollWidth": 223
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiAvatar-root MuiAvatar-rounded css-qsyfbd",
+            "left": -308,
+            "right": -272,
+            "clientWidth": 34,
+            "scrollWidth": 34
+          },
+          {
+            "tag": "img",
+            "id": "",
+            "className": "MuiAvatar-img css-45do71",
+            "left": -307,
+            "right": -273,
+            "clientWidth": 34,
+            "scrollWidth": 34
+          },
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-vee12",
+            "left": -262,
+            "right": -85,
+            "clientWidth": 177,
+            "scrollWidth": 179
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "className": "MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1j9s0ce",
+            "left": -77,
+            "right": -33,
+            "clientWidth": 42,
+            "scrollWidth": 42
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": -67,
+            "right": -43,
+            "clientWidth": 24,
+            "scrollWidth": 24
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/768-login.png"
+    },
+    {
+      "width": 768,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 768,
+        "viewportHeight": 880,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 66,
+            "right": 66,
+            "clientWidth": 0,
+            "scrollWidth": 54
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 66,
+            "right": 66,
+            "clientWidth": 0,
+            "scrollWidth": 58
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 66,
+            "right": 66,
+            "clientWidth": 0,
+            "scrollWidth": 56
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation16 MuiDrawer-paper MuiDrawer-paperAnchorLeft css-1vlp113",
+            "left": -340,
+            "right": 0,
+            "clientWidth": 339,
+            "scrollWidth": 339
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-qtq3ix",
+            "left": -332,
+            "right": -9,
+            "clientWidth": 323,
+            "scrollWidth": 323
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-oekyaf",
+            "left": -308,
+            "right": -33,
+            "clientWidth": 275,
+            "scrollWidth": 275
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiStack-root css-9zgolr",
+            "left": -308,
+            "right": -85,
+            "clientWidth": 223,
+            "scrollWidth": 223
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiAvatar-root MuiAvatar-rounded css-qsyfbd",
+            "left": -308,
+            "right": -272,
+            "clientWidth": 34,
+            "scrollWidth": 34
+          },
+          {
+            "tag": "img",
+            "id": "",
+            "className": "MuiAvatar-img css-45do71",
+            "left": -307,
+            "right": -273,
+            "clientWidth": 34,
+            "scrollWidth": 34
+          },
+          {
+            "tag": "h6",
+            "id": "",
+            "className": "MuiTypography-root MuiTypography-h6 MuiTypography-noWrap css-vee12",
+            "left": -262,
+            "right": -85,
+            "clientWidth": 177,
+            "scrollWidth": 179
+          },
+          {
+            "tag": "button",
+            "id": "",
+            "className": "MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1j9s0ce",
+            "left": -77,
+            "right": -33,
+            "clientWidth": 42,
+            "scrollWidth": 42
+          },
+          {
+            "tag": "svg",
+            "id": "",
+            "className": "",
+            "left": -67,
+            "right": -43,
+            "clientWidth": 24,
+            "scrollWidth": 24
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/768-register.png"
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1024,
+        "viewportHeight": 900,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "div",
+            "id": "inicio",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-l14pq2",
+            "left": 0,
+            "right": 1024,
+            "clientWidth": 1024,
+            "scrollWidth": 1184
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-zc4q0i",
+            "left": 24,
+            "right": 1000,
+            "clientWidth": 974,
+            "scrollWidth": 1064
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1024-landing.png"
+    },
+    {
+      "width": 1024,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1024,
+        "viewportHeight": 900,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-15jqnwb",
+            "left": 24,
+            "right": 456,
+            "clientWidth": 430,
+            "scrollWidth": 514
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 530,
+            "right": 530,
+            "clientWidth": 0,
+            "scrollWidth": 58
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 530,
+            "right": 530,
+            "clientWidth": 0,
+            "scrollWidth": 56
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 530,
+            "right": 530,
+            "clientWidth": 0,
+            "scrollWidth": 155
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1024-login.png"
+    },
+    {
+      "width": 1024,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1024,
+        "viewportHeight": 900,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-15jqnwb",
+            "left": 24,
+            "right": 456,
+            "clientWidth": 430,
+            "scrollWidth": 514
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 530,
+            "right": 530,
+            "clientWidth": 0,
+            "scrollWidth": 54
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 530,
+            "right": 530,
+            "clientWidth": 0,
+            "scrollWidth": 58
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 530,
+            "right": 530,
+            "clientWidth": 0,
+            "scrollWidth": 56
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1024-register.png"
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1440,
+        "viewportHeight": 980,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "div",
+            "id": "inicio",
+            "className": "app-box app-density-standard app-surface-default app-intent-default MuiBox-root css-l14pq2",
+            "left": 0,
+            "right": 1440,
+            "clientWidth": 1440,
+            "scrollWidth": 1600
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-zc4q0i",
+            "left": 24,
+            "right": 1416,
+            "clientWidth": 1390,
+            "scrollWidth": 1480
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1440-landing.png"
+    },
+    {
+      "width": 1440,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1440,
+        "viewportHeight": 980,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-15jqnwb",
+            "left": 24,
+            "right": 864,
+            "clientWidth": 838,
+            "scrollWidth": 922
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 946,
+            "right": 946,
+            "clientWidth": 0,
+            "scrollWidth": 58
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 946,
+            "right": 946,
+            "clientWidth": 0,
+            "scrollWidth": 56
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 946,
+            "right": 946,
+            "clientWidth": 0,
+            "scrollWidth": 155
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1440-login.png"
+    },
+    {
+      "width": 1440,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1440,
+        "viewportHeight": 980,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "auto",
+        "overflowingElements": [
+          {
+            "tag": "div",
+            "id": "",
+            "className": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 css-15jqnwb",
+            "left": 24,
+            "right": 864,
+            "clientWidth": 838,
+            "scrollWidth": 922
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 946,
+            "right": 946,
+            "clientWidth": 0,
+            "scrollWidth": 54
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 946,
+            "right": 946,
+            "clientWidth": 0,
+            "scrollWidth": 58
+          },
+          {
+            "tag": "legend",
+            "id": "",
+            "className": "css-81qg8w",
+            "left": 946,
+            "right": 946,
+            "clientWidth": 0,
+            "scrollWidth": 56
+          }
+        ],
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1440-register.png"
+    }
+  ],
+  "missing": []
+}

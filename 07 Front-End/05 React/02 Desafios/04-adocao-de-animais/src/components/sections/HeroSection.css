@@ -1,0 +1,138 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 120px 0 110px;
+  background: var(--hero-gradient);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(47, 79, 63, 0.12), transparent);
+  bottom: -140px;
+  left: -120px;
+  pointer-events: none;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(197, 123, 50, 0.2), transparent);
+  top: -120px;
+  right: -120px;
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3.6rem;
+  align-items: center;
+}
+
+.hero-content h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 4vw, 4.1rem);
+  line-height: 1.08;
+  margin-bottom: 1.5rem;
+}
+
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.72rem;
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.hero-lead {
+  font-size: 1.08rem;
+  color: var(--color-muted);
+  max-width: 520px;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.hero-meta {
+  list-style: none;
+  display: grid;
+  gap: 0.4rem;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.hero-card {
+  background: var(--color-surface);
+  padding: 14px;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+  position: relative;
+  animation: rise 700ms ease-out;
+  border: 1px solid var(--color-border);
+}
+
+.hero-card img {
+  width: 100%;
+  border-radius: calc(var(--radius-xl) - 10px);
+  display: block;
+}
+
+.hero-card figcaption {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  margin-top: 0.9rem;
+}
+
+.hero-badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: rgba(47, 79, 63, 0.92);
+  color: #fff;
+  padding: 8px 14px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  border-radius: 999px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 110px 0 90px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

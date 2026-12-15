@@ -1,0 +1,16 @@
+.wrapper {
+  text-align: center;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.title {
+  margin: 0;
+  color: var(--color-title);
+  font-size: 1.15rem;
+}
+
+.description {
+  margin: 0;
+  color: var(--color-muted);
+}

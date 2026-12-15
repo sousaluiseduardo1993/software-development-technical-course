@@ -1,0 +1,267 @@
+{
+  "bundleSize": 1724637,
+  "generatedAt": "2026-04-15T19:58:19.557Z",
+  "unit": "bytes",
+  "files": [
+    {
+      "file": "mui-x-data-grid-FfxLM3gd.js",
+      "size": 406412
+    },
+    {
+      "file": "mui-material-DRuosnIj.js",
+      "size": 338165
+    },
+    {
+      "file": "mui-x-date-pickers-BWeFZBoj.js",
+      "size": 209286
+    },
+    {
+      "file": "react-dom-CsuGk0o6.js",
+      "size": 184090
+    },
+    {
+      "file": "index-7WCGmytG.js",
+      "size": 158248
+    },
+    {
+      "file": "mui-system-fMxlgjmO.js",
+      "size": 52672
+    },
+    {
+      "file": "AccountPage-dLGxsvNN.js",
+      "size": 37205
+    },
+    {
+      "file": "react-router-DF9Y2xqZ.js",
+      "size": 37119
+    },
+    {
+      "file": "query-B7xZtKCe.js",
+      "size": 35294
+    },
+    {
+      "file": "emotion-DRC5JZR1.js",
+      "size": 26561
+    },
+    {
+      "file": "AdminPage-LjbcImE1.js",
+      "size": 23975
+    },
+    {
+      "file": "dayjs-C7lYpDtY.js",
+      "size": 15015
+    },
+    {
+      "file": "PublicShell-D9cT79nK.js",
+      "size": 13133
+    },
+    {
+      "file": "DashboardLayoutPage-Be_2aqqb.js",
+      "size": 12307
+    },
+    {
+      "file": "HomePage-eIQg_7iq.js",
+      "size": 11632
+    },
+    {
+      "file": "mui-icons-_ub3EYPs.js",
+      "size": 10623
+    },
+    {
+      "file": "LandingPage-DFcQb_tI.js",
+      "size": 10545
+    },
+    {
+      "file": "MealsPage-Cbl3-Tv-.js",
+      "size": 10247
+    },
+    {
+      "file": "WorkoutsPage-DS_2tZ83.js",
+      "size": 10041
+    },
+    {
+      "file": "mui-lab-D-hg40p-.js",
+      "size": 9667
+    },
+    {
+      "file": "AgendaPage-B8K6tgrc.js",
+      "size": 9551
+    },
+    {
+      "file": "HabitsPage-oY3YiHyq.js",
+      "size": 9539
+    },
+    {
+      "file": "NotificationsPage-CtIhRN6f.js",
+      "size": 9160
+    },
+    {
+      "file": "react-core-SsZjtT7H.js",
+      "size": 8617
+    },
+    {
+      "file": "AdminUsersTab-DYyFhU0W.js",
+      "size": 7928
+    },
+    {
+      "file": "HydrationPage-COO1Vu5V.js",
+      "size": 6925
+    },
+    {
+      "file": "useListFilterController-OGgo6niQ.js",
+      "size": 5042
+    },
+    {
+      "file": "LoginPage-Ohu-hayt.js",
+      "size": 3835
+    },
+    {
+      "file": "AdminBillingTab-CqcX1N7Q.js",
+      "size": 3381
+    },
+    {
+      "file": "AdminAuditTab-B-aB4UPS.js",
+      "size": 3339
+    },
+    {
+      "file": "schemas-Czh_oKol.js",
+      "size": 2798
+    },
+    {
+      "file": "ResetPasswordPage-Dniel9SL.js",
+      "size": 2463
+    },
+    {
+      "file": "useHydrationTracker-DO9UCasc.js",
+      "size": 2425
+    },
+    {
+      "file": "ResponsiveEntityDataGridDesktop-By1J8a-Z.js",
+      "size": 2355
+    },
+    {
+      "file": "ConfirmEmailPage-DfOnphzc.js",
+      "size": 2240
+    },
+    {
+      "file": "ExportPage-8cZSAeuy.js",
+      "size": 2180
+    },
+    {
+      "file": "RegisterPage-DELL9kWO.js",
+      "size": 2141
+    },
+    {
+      "file": "date-DQPNSw-g.js",
+      "size": 1967
+    },
+    {
+      "file": "ConfirmDialog-TZetbL7O.js",
+      "size": 1878
+    },
+    {
+      "file": "dashboardCopy-Bh7uUx4l.js",
+      "size": 1806
+    },
+    {
+      "file": "FormDialog-25MQdPs8.js",
+      "size": 1729
+    },
+    {
+      "file": "useExportReports-CY7xsyAN.js",
+      "size": 1665
+    },
+    {
+      "file": "AdminSecurityTab-Doa0Ikjt.js",
+      "size": 1631
+    },
+    {
+      "file": "SelectableMobileRowCard-BJtylrMh.js",
+      "size": 1606
+    },
+    {
+      "file": "mui-styled-engine-DAGTxwIm.js",
+      "size": 1365
+    },
+    {
+      "file": "InformativeMobileCard-Chvd0qxQ.js",
+      "size": 1214
+    },
+    {
+      "file": "ActivityTimelineCard-Brgfzvrt.js",
+      "size": 1164
+    },
+    {
+      "file": "mealsAdapter-D6UbRkN3.js",
+      "size": 1150
+    },
+    {
+      "file": "workoutsAdapter-C4D7UOW8.js",
+      "size": 1068
+    },
+    {
+      "file": "useMobileDrawerLifecycle-DBgth_YB.js",
+      "size": 982
+    },
+    {
+      "file": "agendaAdapter-O0ruZGLj.js",
+      "size": 949
+    },
+    {
+      "file": "FilterBar-Bd0s1gX6.js",
+      "size": 908
+    },
+    {
+      "file": "useConfirmableAction-Oml5iUhI.js",
+      "size": 901
+    },
+    {
+      "file": "habitsAdapter-Fq7XHn_0.js",
+      "size": 860
+    },
+    {
+      "file": "useAsyncActionController-BTqYakWR.js",
+      "size": 860
+    },
+    {
+      "file": "AdminOverviewTab-dajr955h.js",
+      "size": 784
+    },
+    {
+      "file": "DashboardActionsContext-relXbvuX.js",
+      "size": 758
+    },
+    {
+      "file": "serviceTransformers-PGQdq4lx.js",
+      "size": 567
+    },
+    {
+      "file": "mui-private-theming-BEQ7-paI.js",
+      "size": 480
+    },
+    {
+      "file": "EntityListRoot-Di5UrULt.js",
+      "size": 452
+    },
+    {
+      "file": "useDestructiveConfirmController-C4OrLuh4.js",
+      "size": 425
+    },
+    {
+      "file": "queryKeys-Dci5mG6h.js",
+      "size": 369
+    },
+    {
+      "file": "AppSuccess-CStqM4kc.js",
+      "size": 347
+    },
+    {
+      "file": "DashboardStatusAlerts-BN3ugL93.js",
+      "size": 344
+    },
+    {
+      "file": "AppLoading-UEfo1oyK.js",
+      "size": 252
+    }
+  ]
+}

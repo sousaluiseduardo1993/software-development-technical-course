@@ -1,0 +1,35 @@
+.sectionHeader {
+  max-width: 640px;
+  margin-inline: 0;
+}
+
+.sectionHeaderCenter {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.eyebrow {
+  width: fit-content;
+  padding: 7px 13px;
+  border: var(--surface-border);
+  border-radius: 999px;
+  background: var(--gradient-eyebrow);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-secondary-dark);
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.eyebrowCenter {
+  margin-inline: auto;
+}
+
+.subtitle {
+  max-width: 580px;
+  margin-inline: 0;
+}
+
+.subtitleCenter {
+  max-width: 660px;
+  margin-inline: auto;
+}

@@ -1,0 +1,8 @@
+export function createHttpError(status, message, code = null) {
+  const error = new Error(message);
+  error.status = status;
+  if (code) {
+    error.code = code;
+  }
+  return error;
+}

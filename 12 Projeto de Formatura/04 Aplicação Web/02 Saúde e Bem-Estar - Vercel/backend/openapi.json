@@ -1,0 +1,187 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Saúde e Bem-Estar API",
+    "version": "1.0.0",
+    "description": "Contrato da API v1. Billing é apenas demo fora de produção e fica desabilitado em produção."
+  },
+  "servers": [{ "url": "/api/v1" }],
+  "security": [{ "bearerAuth": [] }],
+  "paths": {
+    "/autenticacao/cadastro": {
+      "post": {
+        "security": [],
+        "operationId": "register",
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/RegisterInput" } } } },
+        "responses": { "201": { "$ref": "#/components/responses/AuthSession" }, "400": { "$ref": "#/components/responses/Error" }, "409": { "$ref": "#/components/responses/Error" } }
+      }
+    },
+    "/autenticacao/login": {
+      "post": {
+        "security": [],
+        "operationId": "login",
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/LoginInput" } } } },
+        "responses": { "200": { "$ref": "#/components/responses/AuthSession" }, "401": { "$ref": "#/components/responses/Error" } }
+      }
+    },
+    "/autenticacao/refresh": {
+      "post": {
+        "security": [{ "refreshCookie": [] }],
+        "operationId": "refreshSession",
+        "responses": { "200": { "$ref": "#/components/responses/AuthSession" }, "401": { "$ref": "#/components/responses/Error" } }
+      }
+    },
+    "/autenticacao/eu": {
+      "get": { "operationId": "getCurrentUser", "responses": { "200": { "$ref": "#/components/responses/User" }, "401": { "$ref": "#/components/responses/Error" } } }
+    },
+    "/autenticacao/logout": {
+      "post": { "operationId": "logout", "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } }
+    },
+    "/conta": {
+      "get": { "operationId": "getAccount", "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } },
+      "delete": { "operationId": "deleteOwnAccount", "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } }
+    },
+    "/conta/plano/upgrade": {
+      "post": { "operationId": "simulatePlanUpgrade", "responses": { "200": { "$ref": "#/components/responses/Success" }, "503": { "$ref": "#/components/responses/Error" } } }
+    },
+    "/habitos": { "$ref": "#/components/pathItems/CrudCollection" },
+    "/habitos/{id}": { "$ref": "#/components/pathItems/CrudItem" },
+    "/refeicoes": { "$ref": "#/components/pathItems/CrudCollection" },
+    "/refeicoes/{id}": { "$ref": "#/components/pathItems/CrudItem" },
+    "/treinos": { "$ref": "#/components/pathItems/CrudCollection" },
+    "/treinos/{id}": { "$ref": "#/components/pathItems/CrudItem" },
+    "/agenda": { "$ref": "#/components/pathItems/CrudCollection" },
+    "/agenda/{id}": { "$ref": "#/components/pathItems/CrudItem" },
+    "/hidratacao": {
+      "get": { "operationId": "getTodayHydration", "responses": { "200": { "$ref": "#/components/responses/Success" } } },
+      "post": { "operationId": "addHydration", "responses": { "200": { "$ref": "#/components/responses/Success" } } }
+    },
+    "/notificacoes": {
+      "get": { "operationId": "listNotifications", "parameters": [{ "$ref": "#/components/parameters/Page" }, { "$ref": "#/components/parameters/Limit" }], "responses": { "200": { "$ref": "#/components/responses/Success" } } }
+    },
+    "/exportacao/csv": {
+      "get": {
+        "operationId": "exportCsv",
+        "responses": { "200": { "description": "CSV plano e limitado", "content": { "text/csv": { "schema": { "type": "string" } } } } }
+      }
+    },
+    "/exportacao/pdf": {
+      "get": {
+        "operationId": "exportPdf",
+        "responses": { "200": { "description": "PDF limitado", "content": { "application/pdf": { "schema": { "type": "string", "contentEncoding": "binary" } } } } }
+      }
+    },
+    "/admin/resumo": {
+      "get": { "operationId": "getAdminSummary", "responses": { "200": { "$ref": "#/components/responses/Success" }, "403": { "$ref": "#/components/responses/Error" } } }
+    },
+    "/admin/usuarios": { "get": { "operationId": "listAdminUsers", "parameters": [{ "$ref": "#/components/parameters/Page" }, { "$ref": "#/components/parameters/Limit" }], "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/autenticacao/esqueci-senha": { "post": { "security": [], "operationId": "requestPasswordReset", "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/PasswordResetRequestInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/autenticacao/redefinir-senha": { "post": { "security": [], "operationId": "resetPassword", "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/PasswordResetInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "400": { "$ref": "#/components/responses/Error" } } } },
+    "/autenticacao/confirmar-email": { "post": { "security": [], "operationId": "confirmEmail", "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/TokenInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "400": { "$ref": "#/components/responses/Error" } } } },
+    "/conta/perfil": { "put": { "operationId": "updateAccountProfile", "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AccountProfileInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/conta/email": { "put": { "operationId": "requestAccountEmailChange", "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/EmailInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "503": { "$ref": "#/components/responses/Error" } } } },
+    "/conta/seguranca/senha": { "post": { "operationId": "changeAccountPassword", "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AccountPasswordInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } } },
+    "/conta/seguranca/logins": { "delete": { "operationId": "clearAccountLoginHistory", "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/conta/sessoes": {
+      "get": { "operationId": "listAccountSessions", "responses": { "200": { "description": "Sessões ativas com identificação da sessão atual", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AccountSessionsEnvelope" } } } } } },
+      "delete": { "operationId": "revokeOtherAccountSessions", "responses": { "200": { "$ref": "#/components/responses/Success" } } }
+    },
+    "/conta/sessoes/{id}": { "delete": { "operationId": "revokeAccountSession", "parameters": [{ "$ref": "#/components/parameters/Id" }], "responses": { "200": { "$ref": "#/components/responses/Success" }, "409": { "$ref": "#/components/responses/Error" } } } },
+    "/conta/notificacoes": { "put": { "operationId": "updateAccountNotificationPreferences", "requestBody": { "required": true, "content": { "application/json": { "schema": { "type": "object" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/conta/plano/cancelar": { "post": { "operationId": "simulatePlanCancellation", "responses": { "200": { "$ref": "#/components/responses/Success" }, "503": { "$ref": "#/components/responses/Error" } } } },
+    "/conta/faturas": { "delete": { "operationId": "clearAccountInvoices", "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/conta/faturas/{id}/pdf": { "get": { "operationId": "downloadAccountInvoice", "parameters": [{ "$ref": "#/components/parameters/Id" }], "responses": { "200": { "description": "PDF da fatura", "content": { "application/pdf": { "schema": { "type": "string", "contentEncoding": "binary" } } } }, "404": { "$ref": "#/components/responses/Error" } } } },
+    "/hidratacao/meta": { "put": { "operationId": "updateHydrationGoal", "requestBody": { "required": true, "content": { "application/json": { "schema": { "type": "object" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/hidratacao/{id}": { "delete": { "operationId": "deleteHydrationEntry", "parameters": [{ "$ref": "#/components/parameters/Id" }], "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/notificacoes/resumo": { "get": { "operationId": "getNotificationsSummary", "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/notificacoes/{id}/lida": { "put": { "operationId": "markNotificationRead", "parameters": [{ "$ref": "#/components/parameters/Id" }], "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/notificacoes/lidas": {
+      "put": { "operationId": "markAllNotificationsRead", "responses": { "200": { "$ref": "#/components/responses/Success" } } },
+      "delete": { "operationId": "deleteReadNotifications", "responses": { "200": { "$ref": "#/components/responses/Success" } } }
+    },
+    "/admin/step-up/confirmar-senha": { "post": { "operationId": "confirmAdminStepUp", "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminStepUpInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } } },
+    "/admin/usuarios/{id}": {
+      "parameters": [{ "$ref": "#/components/parameters/Id" }],
+      "get": { "operationId": "getAdminUserDetail", "responses": { "200": { "$ref": "#/components/responses/Success" }, "404": { "$ref": "#/components/responses/Error" } } },
+      "delete": { "operationId": "softDeleteAdminUser", "parameters": [{ "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminDestructiveInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "403": { "$ref": "#/components/responses/Error" } } }
+    },
+    "/admin/usuarios/{id}/diagnostico": { "get": { "operationId": "getAdminUserDiagnostic", "parameters": [{ "$ref": "#/components/parameters/Id" }], "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/manutencao/preflight": { "post": { "operationId": "previewAdminMaintenance", "parameters": [{ "$ref": "#/components/parameters/Id" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminMaintenanceInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/papel": { "put": { "operationId": "updateAdminUserRole", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminRoleInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "403": { "$ref": "#/components/responses/Error" } } } },
+    "/admin/usuarios/{id}/status": { "put": { "operationId": "updateAdminUserStatus", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminStatusInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "403": { "$ref": "#/components/responses/Error" } } } },
+    "/admin/usuarios/{id}/restaurar": { "post": { "operationId": "restoreAdminUser", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminReasonInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/sessoes/revogar-todas": { "post": { "operationId": "revokeAdminUserSessions", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminReasonInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/resetar-senha": { "post": { "operationId": "requestAdminUserPasswordReset", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminReasonInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" }, "503": { "$ref": "#/components/responses/Error" } } } },
+    "/admin/usuarios/{id}/manutencao/notificacoes/marcar-lidas": { "put": { "operationId": "adminMarkUserNotificationsRead", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminMaintenanceInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/manutencao/notificacoes/lidas": { "delete": { "operationId": "adminDeleteUserReadNotifications", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminMaintenanceInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/manutencao/logins": { "delete": { "operationId": "adminDeleteUserLoginHistory", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminMaintenanceInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/manutencao/sessoes-revogadas": { "delete": { "operationId": "adminDeleteUserRevokedSessions", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminMaintenanceInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/manutencao/limpeza-dados": { "post": { "operationId": "adminCleanUserData", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminMaintenanceInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/administradores/convidar": { "post": { "operationId": "inviteAdministrator", "parameters": [{ "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminInviteInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/usuarios/{id}/plano": { "put": { "operationId": "updateAdminUserPlan", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminPlanInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/faturas/{id}/status": { "put": { "operationId": "updateAdminInvoiceStatus", "parameters": [{ "$ref": "#/components/parameters/Id" }, { "$ref": "#/components/parameters/AdminStepUp" }], "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/AdminInvoiceStatusInput" } } } }, "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/auditoria": { "get": { "operationId": "listAdminAudit", "parameters": [{ "$ref": "#/components/parameters/Page" }, { "$ref": "#/components/parameters/Limit" }], "responses": { "200": { "$ref": "#/components/responses/Success" } } } },
+    "/admin/auditoria/exportar": { "get": { "operationId": "exportAdminAudit", "responses": { "200": { "description": "CSV da auditoria", "content": { "text/csv": { "schema": { "type": "string" } } } } } } },
+    "/interno/jobs/notificacoes": { "get": { "security": [], "operationId": "runNotificationsCron", "parameters": [{ "$ref": "#/components/parameters/CronAuthorization" }], "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } }, "post": { "security": [], "operationId": "runNotificationsJob", "parameters": [{ "$ref": "#/components/parameters/JobToken" }], "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } } },
+    "/interno/jobs/admin-soft-delete-purge": { "get": { "security": [], "operationId": "runAdminSoftDeletePurgeCron", "parameters": [{ "$ref": "#/components/parameters/CronAuthorization" }], "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } }, "post": { "security": [], "operationId": "runAdminSoftDeletePurgeJob", "parameters": [{ "$ref": "#/components/parameters/JobToken" }], "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } } },
+    "/interno/jobs/security-retention": { "get": { "security": [], "operationId": "runSecurityRetentionCron", "parameters": [{ "$ref": "#/components/parameters/CronAuthorization" }], "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } }, "post": { "security": [], "operationId": "runSecurityRetentionJob", "parameters": [{ "$ref": "#/components/parameters/JobToken" }], "responses": { "200": { "$ref": "#/components/responses/Success" }, "401": { "$ref": "#/components/responses/Error" } } } }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": { "type": "http", "scheme": "bearer", "bearerFormat": "JWT" },
+      "refreshCookie": { "type": "apiKey", "in": "cookie", "name": "sbe_refresh" }
+    },
+    "parameters": {
+      "Page": { "name": "pagina", "in": "query", "schema": { "type": "integer", "minimum": 1, "default": 1 } },
+      "Limit": { "name": "limite", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 200, "default": 25 } },
+      "Id": { "name": "id", "in": "path", "required": true, "schema": { "type": "integer", "minimum": 1 } },
+      "AdminStepUp": { "name": "X-Admin-Step-Up", "in": "header", "required": true, "schema": { "type": "string", "minLength": 24 } },
+      "JobToken": { "name": "X-Job-Token", "in": "header", "required": true, "schema": { "type": "string", "minLength": 32 } },
+      "CronAuthorization": { "name": "Authorization", "in": "header", "required": true, "schema": { "type": "string", "pattern": "^Bearer .{32,}$" } }
+    },
+    "schemas": {
+      "RegisterInput": { "type": "object", "required": ["nome", "email", "senha"], "properties": { "nome": { "type": "string", "maxLength": 120 }, "email": { "type": "string", "format": "email", "maxLength": 160 }, "senha": { "type": "string", "minLength": 6, "maxLength": 72 } } },
+      "LoginInput": { "type": "object", "required": ["email", "senha"], "properties": { "email": { "type": "string", "format": "email" }, "senha": { "type": "string", "maxLength": 72 } } },
+      "CurrentPasswordInput": { "type": "object", "required": ["senha"], "properties": { "senha": { "type": "string", "maxLength": 72 } } },
+      "PasswordResetRequestInput": { "type": "object", "required": ["email"], "properties": { "email": { "type": "string", "format": "email" }, "canal": { "type": "string" } } },
+      "PasswordResetInput": { "type": "object", "required": ["token", "nova_senha"], "properties": { "token": { "type": "string" }, "nova_senha": { "type": "string", "minLength": 6, "maxLength": 72 } } },
+      "TokenInput": { "type": "object", "required": ["token"], "properties": { "token": { "type": "string" } } },
+      "EmailInput": { "type": "object", "required": ["email"], "properties": { "email": { "type": "string", "format": "email" } } },
+      "AccountProfileInput": { "type": "object", "required": ["nome", "telefone", "idioma", "fuso_horario"], "properties": { "nome": { "type": "string", "maxLength": 120 }, "telefone": { "type": "string", "maxLength": 30 }, "idioma": { "type": "string" }, "fuso_horario": { "type": "string" } } },
+      "AccountPasswordInput": { "type": "object", "required": ["senha_atual", "nova_senha"], "properties": { "senha_atual": { "type": "string", "maxLength": 72 }, "nova_senha": { "type": "string", "minLength": 6, "maxLength": 72 } } },
+      "AdminReasonInput": { "type": "object", "required": ["motivo"], "properties": { "motivo": { "type": "string", "minLength": 8 }, "canal": { "type": "string" } } },
+      "AdminStepUpInput": { "$ref": "#/components/schemas/CurrentPasswordInput" },
+      "AdminRoleInput": { "allOf": [{ "$ref": "#/components/schemas/AdminReasonInput" }, { "type": "object", "required": ["papel"], "properties": { "papel": { "type": "string", "enum": ["user", "admin"] } } }] },
+      "AdminStatusInput": { "allOf": [{ "$ref": "#/components/schemas/AdminReasonInput" }, { "type": "object", "required": ["status"], "properties": { "status": { "type": "string", "enum": ["active", "blocked"] } } }] },
+      "AdminDestructiveInput": { "allOf": [{ "$ref": "#/components/schemas/AdminReasonInput" }, { "type": "object", "required": ["confirmacao", "email_confirmacao"], "properties": { "confirmacao": { "type": "string" }, "email_confirmacao": { "type": "string", "format": "email" } } }] },
+      "AdminInviteInput": { "allOf": [{ "$ref": "#/components/schemas/AdminReasonInput" }, { "$ref": "#/components/schemas/EmailInput" }] },
+      "AdminPlanInput": { "allOf": [{ "$ref": "#/components/schemas/AdminReasonInput" }, { "type": "object", "required": ["nivel", "ciclo", "status"], "properties": { "nivel": { "type": "string", "enum": ["free", "trial", "pro"] }, "ciclo": { "type": "string" }, "status": { "type": "string", "enum": ["active", "canceled", "past_due"] } } }] },
+      "AdminInvoiceStatusInput": { "allOf": [{ "$ref": "#/components/schemas/AdminReasonInput" }, { "type": "object", "required": ["status"], "properties": { "status": { "type": "string", "enum": ["paid", "pending", "trial", "canceled"] } } }] },
+      "AdminMaintenanceInput": { "type": "object", "required": ["acao"], "properties": { "acao": { "type": "string" }, "modulo": { "type": "string" }, "de": { "type": "string", "format": "date" }, "ate": { "type": "string", "format": "date" }, "motivo": { "type": "string", "minLength": 8 }, "total_esperado": { "type": "integer", "minimum": 0 }, "confirmacao": { "type": "string" }, "email_confirmacao": { "type": "string", "format": "email" } } },
+      "User": { "type": "object", "required": ["id", "nome", "email", "role"], "properties": { "id": { "type": "integer" }, "nome": { "type": "string" }, "email": { "type": "string", "format": "email" }, "role": { "type": "string", "enum": ["user", "admin"] }, "status_conta": { "type": "string", "enum": ["active", "blocked", "soft_deleted"] }, "fuso_horario": { "type": "string" } } },
+      "AuthSessionData": { "type": "object", "required": ["token", "usuario"], "properties": { "token": { "type": "string" }, "usuario": { "$ref": "#/components/schemas/User" } } },
+      "AccountSession": { "type": "object", "required": ["id", "dispositivo", "navegador", "ip", "ultimo_acesso", "ativa", "atual", "revogada_em"], "properties": { "id": { "type": "integer" }, "dispositivo": { "type": "string" }, "navegador": { "type": "string" }, "ip": { "type": "string" }, "ultimo_acesso": { "type": ["string", "null"], "format": "date-time" }, "ativa": { "type": "boolean" }, "atual": { "type": "boolean" }, "revogada_em": { "type": ["string", "null"], "format": "date-time" } } },
+      "AccountSessionsData": { "type": "object", "required": ["sessoes"], "properties": { "sessoes": { "type": "array", "items": { "$ref": "#/components/schemas/AccountSession" } } } },
+      "AccountSessionsEnvelope": { "type": "object", "required": ["sucesso", "dados"], "properties": { "sucesso": { "const": true }, "dados": { "$ref": "#/components/schemas/AccountSessionsData" } } },
+      "SuccessEnvelope": { "type": "object", "required": ["sucesso", "dados"], "properties": { "sucesso": { "const": true }, "dados": {}, "meta": { "type": ["object", "null"] } } },
+      "ErrorEnvelope": { "type": "object", "required": ["sucesso", "erro", "requestId"], "properties": { "sucesso": { "const": false }, "erro": { "type": "object", "required": ["codigo", "mensagem"], "properties": { "codigo": { "type": "string" }, "mensagem": { "type": "string" }, "detalhes": {} } }, "requestId": { "type": ["string", "null"] } } }
+    },
+    "responses": {
+      "Success": { "description": "Sucesso", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/SuccessEnvelope" } } } },
+      "User": { "description": "Usuário autenticado", "content": { "application/json": { "schema": { "allOf": [{ "$ref": "#/components/schemas/SuccessEnvelope" }, { "type": "object", "properties": { "dados": { "$ref": "#/components/schemas/User" } } }] } } } },
+      "AuthSession": { "description": "Sessão; refresh token enviado somente por cookie HttpOnly", "headers": { "Set-Cookie": { "schema": { "type": "string" } } }, "content": { "application/json": { "schema": { "allOf": [{ "$ref": "#/components/schemas/SuccessEnvelope" }, { "type": "object", "properties": { "dados": { "$ref": "#/components/schemas/AuthSessionData" } } }] } } } },
+      "Error": { "description": "Erro padronizado", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } }
+    },
+    "pathItems": {
+      "CrudCollection": {
+        "get": { "operationId": "listResource", "parameters": [{ "$ref": "#/components/parameters/Page" }, { "$ref": "#/components/parameters/Limit" }], "responses": { "200": { "$ref": "#/components/responses/Success" } } },
+        "post": { "operationId": "createResource", "requestBody": { "required": true, "content": { "application/json": { "schema": { "type": "object" } } } }, "responses": { "201": { "$ref": "#/components/responses/Success" }, "409": { "$ref": "#/components/responses/Error" } } }
+      },
+      "CrudItem": {
+        "parameters": [{ "$ref": "#/components/parameters/Id" }],
+        "put": { "operationId": "updateResource", "responses": { "200": { "$ref": "#/components/responses/Success" } } },
+        "delete": { "operationId": "deleteResource", "responses": { "200": { "$ref": "#/components/responses/Success" } } }
+      }
+    }
+  }
+}

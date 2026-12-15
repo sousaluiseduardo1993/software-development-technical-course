@@ -1,0 +1,71 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  min-height: 100%;
+  padding: clamp(1rem, 2vw, 1.35rem);
+  border: 1px solid var(--borderStrong);
+  border-radius: var(--radiusMd);
+  background: linear-gradient(150deg, #ffffff 0%, var(--surfaceAlt) 100%);
+  box-shadow: var(--shadowSoft);
+  transition:
+    transform 170ms ease,
+    box-shadow 190ms ease,
+    border-color 190ms ease;
+  animation: cardEntrance 460ms ease both;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #a9c4e8;
+  box-shadow: 0 28px 46px -38px rgb(7 42 86 / 95%);
+}
+
+.title {
+  margin: 0;
+  color: var(--textPrimary);
+  font-size: clamp(1.12rem, 1rem + 0.4vw, 1.3rem);
+  line-height: 1.25;
+}
+
+.description {
+  margin: 0;
+  color: var(--textMuted);
+}
+
+.button {
+  align-self: flex-start;
+  margin-top: auto;
+  border: 0;
+  border-radius: 0.75rem;
+  padding: 0.62rem 0.96rem;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  background: linear-gradient(92deg, var(--accent), #0f639f);
+  box-shadow: 0 13px 24px -17px rgb(10 54 98 / 90%);
+  transition:
+    transform 160ms ease,
+    filter 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

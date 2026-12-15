@@ -1,0 +1,72 @@
+.footer {
+  background: linear-gradient(120deg, #1b241f, #1f2a23);
+  color: #f5efe6;
+  padding: 72px 0 28px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.footer-brand h3 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer-brand p {
+  color: rgba(245, 239, 230, 0.75);
+  line-height: 1.6;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.footer-links a {
+  color: rgba(245, 239, 230, 0.85);
+  border-bottom: 1px solid transparent;
+  transition: color var(--transition-base), border-color var(--transition-base);
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: #fff;
+  border-color: var(--color-accent);
+}
+
+.footer-contact h4,
+.footer-hours h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer-contact address {
+  font-style: normal;
+  color: rgba(245, 239, 230, 0.75);
+  line-height: 1.7;
+}
+
+.footer-hours p {
+  color: rgba(245, 239, 230, 0.75);
+  margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(245, 239, 230, 0.15);
+  padding-top: 1.8rem;
+  color: rgba(245, 239, 230, 0.6);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

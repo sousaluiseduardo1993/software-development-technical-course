@@ -1,0 +1,101 @@
+name: Quality gates
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  backend-static:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - run: npm run openapi:check
+      - run: npm run security:scan
+      - run: npm run test:unit
+      - run: npm audit --omit=dev --audit-level=high
+
+  backend-integration:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: saude_bem_estar
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d saude_bem_estar"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      NODE_ENV: test
+      DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/saude_bem_estar
+      DB_SSL_ENABLED: "false"
+      JWT_SECRET: ci-jwt-secret-with-at-least-32-characters
+      FRONTEND_URL: http://localhost:5173
+      APP_URL: http://localhost:3006
+      CORS_ORIGINS: http://localhost:5173
+      BILLING_MODE: demo
+      EXPOSE_RESET_TOKEN: "true"
+      ENABLE_NOTIFICATION_JOB: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm run migrate:reset -- --confirm-reset
+      - run: npm run migrate:status
+      - run: npm run doctor
+      - run: npm run smoke
+      - run: npm run smoke:notificacoes
+      - run: npm run test:hydration
+      - run: npm run regression
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run api:types
+      - run: git diff --exit-code -- src/types/generated
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npm run bundle:check
+      - run: npm run bundle:enforce
+      - run: npm run hardening:audit
+      - run: npx playwright install --with-deps chromium
+      - run: npm run hardening:responsive:playwright
+      - run: npm audit --audit-level=high

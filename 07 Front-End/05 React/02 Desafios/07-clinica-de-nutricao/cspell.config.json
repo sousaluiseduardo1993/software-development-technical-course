@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+  "version": "0.2",
+  "language": "pt-BR,en",
+  "import": [
+    "@cspell/dict-pt-br/cspell-ext.json"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "dist",
+    "package-lock.json"
+  ],
+  "words": [
+    "Essentia",
+    "essentianutricao",
+    "SGAS",
+    "linkedin",
+    "whatsapp",
+    "servicos",
+    "veganos",
+    "nutricao",
+    "reeducacao",
+    "Segoe",
+    "bioimpedancia",
+    "mailto",
+    "notchedOutline",
+    "noopener",
+    "noreferrer",
+    "shortName"
+  ]
+}

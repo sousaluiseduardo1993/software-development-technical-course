@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifact": "ResponsiveChecklist",
+  "runId": "manual",
+  "generatedAt": "2026-04-25T16:44:07.829Z",
+  "requiredWidths": [
+    320,
+    768,
+    1024,
+    1440
+  ],
+  "checklist": [
+    {
+      "width": 320,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/320-landing.png",
+        ".hardening/responsive-evidence/320-login.png",
+        ".hardening/responsive-evidence/320-register.png"
+      ],
+      "issues": []
+    },
+    {
+      "width": 768,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/768-landing.png",
+        ".hardening/responsive-evidence/768-login.png",
+        ".hardening/responsive-evidence/768-register.png"
+      ],
+      "issues": []
+    },
+    {
+      "width": 1024,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/1024-landing.png",
+        ".hardening/responsive-evidence/1024-login.png",
+        ".hardening/responsive-evidence/1024-register.png"
+      ],
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "evidenceFiles": [
+        ".hardening/responsive-evidence/1440-landing.png",
+        ".hardening/responsive-evidence/1440-login.png",
+        ".hardening/responsive-evidence/1440-register.png"
+      ],
+      "issues": []
+    }
+  ],
+  "routeChecks": [
+    {
+      "width": 320,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 320,
+        "viewportHeight": 740,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/320-landing.png"
+    },
+    {
+      "width": 320,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 320,
+        "viewportHeight": 740,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.16
+      },
+      "screenshot": ".hardening/responsive-evidence/320-login.png"
+    },
+    {
+      "width": 320,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 320,
+        "viewportHeight": 740,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.16
+      },
+      "screenshot": ".hardening/responsive-evidence/320-register.png"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 768,
+        "viewportHeight": 880,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/768-landing.png"
+    },
+    {
+      "width": 768,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 768,
+        "viewportHeight": 880,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/768-login.png"
+    },
+    {
+      "width": 768,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 768,
+        "viewportHeight": 880,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/768-register.png"
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1024,
+        "viewportHeight": 900,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1024-landing.png"
+    },
+    {
+      "width": 1024,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1024,
+        "viewportHeight": 900,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1024-login.png"
+    },
+    {
+      "width": 1024,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1024,
+        "viewportHeight": 900,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1024-register.png"
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "routeName": "landing",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1440,
+        "viewportHeight": 980,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1440-landing.png"
+    },
+    {
+      "width": 1440,
+      "route": "/login",
+      "routeName": "login",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1440,
+        "viewportHeight": 980,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1440-login.png"
+    },
+    {
+      "width": 1440,
+      "route": "/cadastro",
+      "routeName": "register",
+      "alignment": "PASS",
+      "density": "PASS",
+      "readability": "PASS",
+      "issues": [],
+      "diagnostics": {
+        "viewportWidth": 1440,
+        "viewportHeight": 980,
+        "horizontalOverflowPx": 0,
+        "overflowXRoot": "visible",
+        "overflowXBody": "hidden",
+        "clippedInteractive": [],
+        "tinyInteractive": [],
+        "minFontSize": 11.52
+      },
+      "screenshot": ".hardening/responsive-evidence/1440-register.png"
+    }
+  ],
+  "missing": []
+}

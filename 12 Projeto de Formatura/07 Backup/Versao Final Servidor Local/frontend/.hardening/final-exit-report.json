@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifact": "HardeningFinalExitReport",
+  "runId": "run_1776342870344_0b1nc2",
+  "generatedAt": "2026-04-16T12:45:51.341Z",
+  "phaseResults": [
+    {
+      "id": 0,
+      "name": "Structural Audit",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 1,
+      "name": "Quality Gates",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 2,
+      "name": "Performance Evidence",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 3,
+      "name": "Route Code Splitting",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 4,
+      "name": "Bundle Budget Enforced",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 5,
+      "name": "Deterministic State",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 6,
+      "name": "API Layer Standard",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 7,
+      "name": "UI State System",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 8,
+      "name": "Design Consistency",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 9,
+      "name": "Responsive Validation",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 10,
+      "name": "Accessibility Critical",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 11,
+      "name": "Automated Cleanup",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 12,
+      "name": "Design System Enforcement",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 13,
+      "name": "Automated Audit Scan",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 14,
+      "name": "Critical Flow Tests",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 15,
+      "name": "Stress Tests",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 16,
+      "name": "Final Responsive Checklist",
+      "status": "completed",
+      "attempts": 1
+    },
+    {
+      "id": 17,
+      "name": "Final Component Contracts",
+      "status": "completed",
+      "attempts": 1
+    }
+  ],
+  "qualityGates": {
+    "hardeningRunCompleted": true,
+    "typescriptZeroErrors": true,
+    "lintZeroWarnings": true,
+    "testsPassing": true,
+    "buildOk": true,
+    "deterministicState": true,
+    "apiLayerStandard": true,
+    "uiStateSystem": true,
+    "cleanupEnforced": true,
+    "designConsistency": true,
+    "designSystemEnforced": true,
+    "artifactsConsistent": true
+  },
+  "bundleBudget": {
+    "passed": true,
+    "withinLimit": true,
+    "baselineBytes": 1724637,
+    "currentBytes": 1724711,
+    "limitBytes": 1897100,
+    "growthThresholdPercent": 10
+  },
+  "responsive": {
+    "passed": true,
+    "requiredWidths": [
+      320,
+      768,
+      1024,
+      1440
+    ],
+    "widths": [
+      {
+        "width": 320,
+        "alignment": "PASS",
+        "density": "PASS",
+        "readability": "PASS",
+        "evidenceCount": 3
+      },
+      {
+        "width": 768,
+        "alignment": "PASS",
+        "density": "PASS",
+        "readability": "PASS",
+        "evidenceCount": 3
+      },
+      {
+        "width": 1024,
+        "alignment": "PASS",
+        "density": "PASS",
+        "readability": "PASS",
+        "evidenceCount": 3
+      },
+      {
+        "width": 1440,
+        "alignment": "PASS",
+        "density": "PASS",
+        "readability": "PASS",
+        "evidenceCount": 3
+      }
+    ],
+    "evidenceComplete": true
+  },
+  "stress": {
+    "passed": true,
+    "scenarios": {
+      "slowApi": true,
+      "error500": true,
+      "emptyList": true,
+      "largeList": true
+    }
+  },
+  "finalStatus": "PASS",
+  "blockedBy": []
+}

@@ -1,0 +1,34 @@
+.app {
+  background: transparent;
+  color: var(--color-ink);
+}
+
+main {
+  display: block;
+}
+
+section {
+  padding: var(--section-spacing) 0;
+  scroll-margin-top: 96px;
+  position: relative;
+  animation: fadeUp 700ms ease both;
+}
+
+section:nth-of-type(2) {
+  animation-delay: 80ms;
+}
+
+section:nth-of-type(3) {
+  animation-delay: 140ms;
+}
+
+section:nth-of-type(4) {
+  animation-delay: 200ms;
+}
+
+@media (max-width: 640px) {
+  section {
+    padding: var(--section-spacing-sm) 0;
+    scroll-margin-top: 88px;
+  }
+}

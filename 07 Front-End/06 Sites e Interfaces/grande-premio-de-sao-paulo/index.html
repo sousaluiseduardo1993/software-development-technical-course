@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏁 GP São Paulo 2025 - Ingressos Interlagos</title>
+
+  <!-- Bootstrap & Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <style>
+
+html { scroll-behavior: smooth; }
+  body {font-family:'Poppins', sans-serif; background-color:#0d0d0d; color:#fff; overflow-x:hidden;}
+
+  .navbar {background:rgba(0,0,0,0.25)!important; transition:all 0.5s ease; backdrop-filter:blur(10px);} 
+  .navbar.scrolled {background:rgba(0,0,0,0.6)!important; box-shadow:0 0 15px rgba(208,2,27,0.4);} 
+
+  .navbar-brand {color:#d0021b!important; letter-spacing:2px; font-weight:700; font-size:1.3rem;}
+  .navbar-nav .nav-link {color:#fff!important; text-transform:uppercase; margin-left:15px; transition:color .3s;}
+  .navbar-nav .nav-link:hover {color:#d0021b!important;}
+
+  .hero-content h1 {background:linear-gradient(135deg,#fff,#d0021b); -webkit-background-clip:text; -webkit-text-fill-color:transparent; text-shadow:0 0 10px rgba(255,255,255,0.3);}
+  .hero-content p {font-size:1.2rem; color:#eaeaea; margin-bottom:25px; text-shadow:0 0 8px rgba(0,0,0,0.5);} 
+
+  .btn-glass {background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.25); color:#fff; padding:10px 28px; border-radius:40px; margin-right:10px; backdrop-filter:blur(6px); transition:all .3s ease; text-transform:uppercase; font-weight:500;}
+  .btn-glass:hover {background:rgba(255,255,255,0.25); color:#d0021b; box-shadow:0 0 12px #d0021b; transform:translateY(-2px);} 
+
+  .ticket-section {background:#111; padding:100px 0; text-align:center;}
+  .ticket-card {background:#1a1a1a; border:none; border-radius:12px; transition:transform .3s;}
+  .ticket-card:hover {transform:translateY(-8px); box-shadow:0 0 20px rgba(208,2,27,0.5);} 
+
+  .gallery-section {padding:80px 20px; background:#0d0d0d; text-align:center;}
+  .gallery-img {border-radius:16px; transition:transform .5s ease; filter:brightness(95%);} 
+  .gallery-img:hover {transform:scale(1.05); filter:brightness(110%);} 
+
+  footer {background:#000; padding:40px 20px; text-align:center; color:#ccc;}
+  footer a {color:#d0021b; text-decoration:none;}
+  </style>
+</head>
+
+<body>
+  <header id="inicio">
+    <video autoplay muted loop playsinline poster="./assets/img/Interlagos.jpg">
+      <source src="./assets/video/banner-video.mp4" type="video/mp4">
+    </video>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand text-uppercase mx-auto" href="#inicio">F1 Interlagos</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#tickets">Ingressos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Grande Prêmio de São Paulo 2025</h1>
+      <p>Autódromo José Carlos Pace - Interlagos</p>
+      <div>
+        <a href="#tickets" class="btn btn-glass">Ver Ingressos</a>
+        <a href="#circuito" class="btn btn-glass">Ver Circuito</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="tickets" class="ticket-section">
+    <div class="container">
+      <h2 class="mb-3 fw-bold text-uppercase">Ingressos</h2>
+      <p class="mb-5">A edição de 2025 já terminou. Os valores abaixo são ilustrativos. Consulte os preços e a disponibilidade na Eventim.</p>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card ticket-card p-4">
+            <h4 class="text-danger">Arquibancada A</h4>
+            <p>Vista panorâmica da reta dos boxes. Assento numerado.</p>
+            <h5 class="fw-bold">R$ 1.200</h5>
+            <a href="https://www.eventim.com.br/f1saopaulo" class="btn btn-glass">Ver na Eventim</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card ticket-card p-4">
+            <h4 class="text-danger">Setor VIP</h4>
+            <p>Acesso a lounge premium com buffet e open bar.</p>
+            <h5 class="fw-bold">R$ 3.500</h5>
+            <a href="https://www.eventim.com.br/f1saopaulo" class="btn btn-glass">Ver na Eventim</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card ticket-card p-4">
+            <h4 class="text-danger">Premium Lounge</h4>
+            <p>Experiência completa com acesso aos boxes e paddock tour.</p>
+            <h5 class="fw-bold">R$ 6.000</h5>
+            <a href="https://www.eventim.com.br/f1saopaulo" class="btn btn-glass">Ver na Eventim</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="gallery-section">
+    <div class="container">
+      <h2 class="mb-5 fw-bold text-uppercase">Momentos Icônicos</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><img src="./assets/img/AyrtonSenna.jpg" width="2048" height="1384" class="img-fluid gallery-img" alt="Ayrton Senna com a bandeira do Brasil no pódio"></div>
+        <div class="col-md-4"><img id="circuito" src="./assets/img/Interlagos.jpg" width="2048" height="1262" class="img-fluid gallery-img" alt="Vista do circuito de Interlagos"></div>
+        <div class="col-md-4"><img src="./assets/img/Largada.jpg" width="2048" height="1365" class="img-fluid gallery-img" alt="Dois pilotos da Red Bull se cumprimentam na pista"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <p>© 2025 GP São Paulo. Todos os direitos reservados.</p>
+    <p><a href="https://f1saopaulo.com.br/seguranca-e-privacidade/">Política de Privacidade</a> | <a href="https://atendimento.f1saopaulo.com.br/hc/pt-br">Suporte</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const nav = document.querySelector('.navbar');
+    const menu = document.getElementById('navbarNav');
+    nav.addEventListener('click', (event) => {
+      if (event.target.closest('a') && menu.classList.contains('show')) {
+        bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      }
+    });
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+</body>
+</html>

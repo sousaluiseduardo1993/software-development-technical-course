@@ -1,0 +1,26 @@
+.dogs {
+  background: linear-gradient(180deg, rgba(255, 252, 248, 0.95), rgba(247, 241, 234, 0.98));
+}
+
+.dogs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  margin-bottom: 2.5rem;
+}
+
+.dogs-cta {
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .dogs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dogs-grid {
+    grid-template-columns: 1fr;
+  }
+}

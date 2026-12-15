@@ -1,0 +1,42 @@
+.infoCard {
+  border: var(--surface-border);
+  background: var(--gradient-surface-base);
+  box-shadow: var(--shadow-panel);
+}
+
+.contactList {
+  display: grid;
+}
+
+.contactItem {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.infoIcon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: var(--surface-border);
+  border-radius: 14px;
+  background: var(--gradient-accent-soft);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-primary-dark);
+}
+
+.contactText {
+  min-width: 0;
+}
+
+.contactText a {
+  overflow-wrap: anywhere;
+}
+
+.contactText :global(.MuiTypography-root) {
+  overflow-wrap: anywhere;
+}

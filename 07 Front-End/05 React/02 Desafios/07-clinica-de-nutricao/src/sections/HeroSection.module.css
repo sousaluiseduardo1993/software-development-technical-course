@@ -1,0 +1,130 @@
+.homeSection {
+  padding-top: 72px;
+}
+
+.eyebrow {
+  width: fit-content;
+  padding: 7px 13px;
+  border: var(--surface-border);
+  border-radius: 999px;
+  background: var(--gradient-eyebrow);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-secondary-dark);
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.lead {
+  max-width: 38ch;
+}
+
+.statPaper {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+  padding: 14px 16px;
+  border: var(--surface-border);
+  border-radius: 18px;
+  background: var(--gradient-surface-muted);
+  box-shadow: var(--shadow-soft);
+}
+
+.statIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: var(--gradient-accent-soft);
+  color: var(--color-primary-dark);
+}
+
+.visualWrap {
+  position: relative;
+  display: grid;
+  gap: 18px;
+  isolation: isolate;
+}
+
+.visualWrap::before {
+  content: "";
+  position: absolute;
+  top: -10%;
+  right: -6%;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 179, 143, 0.24) 0%, rgba(201, 179, 143, 0) 72%);
+}
+
+.visualWrap::after {
+  content: "";
+  position: absolute;
+  bottom: -10%;
+  left: -10%;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(95, 127, 107, 0.22) 0%, rgba(95, 127, 107, 0) 74%);
+}
+
+.highlightCard {
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+  border: var(--surface-border-strong);
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.99) 0%, rgba(250, 246, 239, 0.965) 100%);
+  box-shadow: var(--shadow-panel);
+}
+
+.highlightCard::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 110px;
+  background: linear-gradient(135deg, rgba(238, 228, 210, 0.48) 0%, rgba(255, 253, 248, 0) 100%);
+}
+
+.highlightCard::after {
+  content: "";
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  width: 56px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: rgba(50, 70, 58, 0.14);
+}
+
+.highlightCard > * {
+  position: relative;
+  z-index: 1;
+}
+
+.highlightEyebrow {
+  color: var(--color-secondary-dark);
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.highlightDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--color-secondary-dark);
+  box-shadow: 0 0 0 7px rgba(201, 179, 143, 0.2);
+}
+
+@media (min-width: 900px) {
+  .homeSection {
+    padding-top: 96px;
+  }
+
+  .highlightCard {
+    padding: 32px;
+  }
+}

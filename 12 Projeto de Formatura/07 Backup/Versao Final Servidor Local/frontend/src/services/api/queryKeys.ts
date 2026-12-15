@@ -1,0 +1,15 @@
+export const queryKeys = {
+  habits: ["habits"],
+  meals: ["meals"],
+  workouts: ["workouts"],
+  agenda: ["agenda"],
+  hydrationToday: ["hydration", "today"],
+  notifications: ["notifications"],
+  notificationsSummary: ["notifications", "summary"],
+  account: ["account"],
+  adminSummary: ["admin", "summary"],
+  adminUsers: ["admin", "users"],
+  adminUserDetail: ["admin", "user-detail"],
+  adminUserDiagnostic: ["admin", "user-diagnostic"],
+  adminAudit: ["admin", "audit"],
+};

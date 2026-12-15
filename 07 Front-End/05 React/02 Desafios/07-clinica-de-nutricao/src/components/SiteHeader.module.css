@@ -1,0 +1,98 @@
+.toolbar {
+  gap: 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.brand {
+  flex-grow: 1;
+  padding: 10px 16px;
+  border: var(--surface-border-strong);
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(255, 253, 248, 0.98) 0%, rgba(238, 228, 210, 0.58) 100%);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-primary-dark);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.nav {
+  display: none;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+.navButton {
+  padding: 10px 16px;
+  border-radius: 14px;
+  color: inherit;
+  font-weight: 600;
+}
+
+.navButton:hover {
+  background-color: var(--color-action-hover);
+  color: var(--color-primary-dark);
+}
+
+.navActions {
+  display: none;
+}
+
+.mobileMenuButton {
+  border: var(--surface-border);
+  border-radius: 14px;
+  background-color: var(--surface-bg);
+  box-shadow: var(--shadow-soft);
+}
+
+.drawerPaper {
+  width: 82%;
+  max-width: 340px;
+  padding: 6px;
+  border-left: var(--surface-border-strong);
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.99) 0%, rgba(250, 246, 239, 0.97) 100%);
+  box-shadow: -18px 0 30px rgba(31, 42, 36, 0.06);
+}
+
+.drawerContent {
+  padding: 24px;
+}
+
+.drawerHeader {
+  margin-bottom: 24px;
+}
+
+.drawerTitle {
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.drawerList {
+  display: grid;
+  gap: 10px;
+}
+
+.drawerListItem {
+  border: var(--surface-border);
+  border-radius: 16px;
+  background: var(--gradient-surface-base);
+}
+
+.drawerListItem:hover {
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.98) 0%, rgba(238, 228, 210, 0.34) 100%);
+}
+
+@media (min-width: 900px) {
+  .brand {
+    flex-grow: 0;
+  }
+
+  .nav {
+    display: flex;
+  }
+
+  .navActions {
+    display: flex;
+  }
+}

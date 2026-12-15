@@ -1,0 +1,22 @@
+.card {
+  overflow: hidden;
+  background: var(--gradient-surface-muted);
+}
+
+.pillarIcon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: var(--surface-border);
+  border-radius: 16px;
+  background: var(--gradient-accent-soft);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-primary-dark);
+}
+
+.pillarDivider {
+  margin-top: 24px;
+}

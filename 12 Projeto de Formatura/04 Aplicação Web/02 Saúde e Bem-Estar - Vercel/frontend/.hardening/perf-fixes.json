@@ -1,0 +1,243 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifact": "PerfFixReport",
+  "runId": "run_1783304390892_bfsktg",
+  "generatedAt": "2026-07-06T02:22:18.404Z",
+  "fixes": [
+    {
+      "component": "AdminUsersTab",
+      "issue": "prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=12)",
+      "fix": "Estabilizacao localizada de render com memoizacao existente no componente",
+      "reason": "Hotspot vinculado a evidencia direta (useMemo, useCallback) sem memoizacao preventiva",
+      "hotspotFile": "src/features/admin/components/AdminUsersTab.tsx",
+      "hotspotLine": 195,
+      "evidence": {
+        "file": "src/features/admin/components/AdminUsersTab.tsx",
+        "line": 195,
+        "tokens": [
+          "useMemo",
+          "useCallback"
+        ],
+        "reasonCode": "APPLIED_EVIDENCE_FOUND"
+      }
+    },
+    {
+      "component": "AdminUsersTab",
+      "issue": "prop instavel \"direction\" em <AppStack> (heuristica, arquivo=12)",
+      "fix": "Estabilizacao localizada de render com memoizacao existente no componente",
+      "reason": "Hotspot vinculado a evidencia direta (useMemo, useCallback) sem memoizacao preventiva",
+      "hotspotFile": "src/features/admin/components/AdminUsersTab.tsx",
+      "hotspotLine": 208,
+      "evidence": {
+        "file": "src/features/admin/components/AdminUsersTab.tsx",
+        "line": 208,
+        "tokens": [
+          "useMemo",
+          "useCallback"
+        ],
+        "reasonCode": "APPLIED_EVIDENCE_FOUND"
+      }
+    },
+    {
+      "component": "AdminUsersTab",
+      "issue": "prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=12)",
+      "fix": "Estabilizacao localizada de render com memoizacao existente no componente",
+      "reason": "Hotspot vinculado a evidencia direta (useMemo, useCallback) sem memoizacao preventiva",
+      "hotspotFile": "src/features/admin/components/AdminUsersTab.tsx",
+      "hotspotLine": 215,
+      "evidence": {
+        "file": "src/features/admin/components/AdminUsersTab.tsx",
+        "line": 215,
+        "tokens": [
+          "useMemo",
+          "useCallback"
+        ],
+        "reasonCode": "APPLIED_EVIDENCE_FOUND"
+      }
+    },
+    {
+      "component": "AdminUsersTab",
+      "issue": "prop instavel \"onSelectedIdsChange\" em <ResponsiveTable> (heuristica, arquivo=12)",
+      "fix": "Estabilizacao localizada de render com memoizacao existente no componente",
+      "reason": "Hotspot vinculado a evidencia direta (useMemo, useCallback) sem memoizacao preventiva",
+      "hotspotFile": "src/features/admin/components/AdminUsersTab.tsx",
+      "hotspotLine": 284,
+      "evidence": {
+        "file": "src/features/admin/components/AdminUsersTab.tsx",
+        "line": 284,
+        "tokens": [
+          "useMemo",
+          "useCallback"
+        ],
+        "reasonCode": "APPLIED_EVIDENCE_FOUND"
+      }
+    }
+  ],
+  "hotspotsEvaluated": [
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 48,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 58,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 66,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 71,
+      "issue": "prop instavel \"direction\" em <ActionBar> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 111,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 121,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 125,
+      "issue": "prop instavel \"direction\" em <ActionBar> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 141,
+      "issue": "prop instavel \"slotProps\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 149,
+      "issue": "prop instavel \"slotProps\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 157,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 161,
+      "issue": "prop instavel \"direction\" em <ActionBar> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 180,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 184,
+      "issue": "prop instavel \"direction\" em <ActionBar> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 201,
+      "issue": "prop instavel \"direction\" em <ActionBar> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 222,
+      "issue": "prop instavel \"direction\" em <AppStack> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/account/components/sections/SecuritySection.tsx",
+      "line": 224,
+      "issue": "prop instavel \"alignItems\" em <AppStack> (heuristica, arquivo=16)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 195,
+      "issue": "prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=12)",
+      "status": "fixed",
+      "reasonCode": "APPLIED_EVIDENCE_FOUND",
+      "reason": "Evidencia encontrada (useMemo, useCallback)"
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 208,
+      "issue": "prop instavel \"direction\" em <AppStack> (heuristica, arquivo=12)",
+      "status": "fixed",
+      "reasonCode": "APPLIED_EVIDENCE_FOUND",
+      "reason": "Evidencia encontrada (useMemo, useCallback)"
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 215,
+      "issue": "prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=12)",
+      "status": "fixed",
+      "reasonCode": "APPLIED_EVIDENCE_FOUND",
+      "reason": "Evidencia encontrada (useMemo, useCallback)"
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 284,
+      "issue": "prop instavel \"onSelectedIdsChange\" em <ResponsiveTable> (heuristica, arquivo=12)",
+      "status": "fixed",
+      "reasonCode": "APPLIED_EVIDENCE_FOUND",
+      "reason": "Evidencia encontrada (useMemo, useCallback)"
+    }
+  ],
+  "summary": {
+    "totalHotspots": 20,
+    "fixedHotspots": 4,
+    "skippedHotspots": 16
+  }
+}

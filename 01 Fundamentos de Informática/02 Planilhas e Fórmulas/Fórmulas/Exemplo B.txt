@@ -1,0 +1,5 @@
+=SE(E3<10;"NORMAL";SE(E3=10;"BALANÇA...";"RUIM DEMAIS"))
+
+Aprovado.
+
+Reprovado

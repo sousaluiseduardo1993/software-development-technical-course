@@ -1,0 +1,69 @@
+{
+  "name": "saude-bem-estar-backend",
+  "version": "3.0.0",
+  "description": "Backend MySQL-only com arquitetura modular por camadas",
+  "main": "src/server.js",
+  "type": "module",
+  "imports": {
+    "#app/*": "./src/app/*",
+    "#features/*": "./src/features/*",
+    "#shared/*": "./src/shared/*",
+    "#services/*": "./src/services/*",
+    "#database/*": "./src/database/*",
+    "#lib/*": "./src/lib/*"
+  },
+  "scripts": {
+    "prestart": "node scripts/ensure-env.js",
+    "predev": "node scripts/ensure-env.js",
+    "premigrate": "node scripts/ensure-env.js",
+    "predoctor": "node scripts/ensure-env.js",
+    "preseed": "node scripts/ensure-env.js",
+    "presmoke": "node scripts/ensure-env.js",
+    "presmoke:notificacoes": "node scripts/ensure-env.js",
+    "pretest:hydration": "node scripts/ensure-env.js",
+    "preregression": "node scripts/ensure-env.js",
+    "preadmin:promote": "node scripts/ensure-env.js",
+    "predoctor:notificacoes": "node scripts/ensure-env.js",
+    "presetup:db": "node scripts/ensure-env.js",
+    "premigrate:reset": "node scripts/ensure-env.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "doctor": "node automacoes/banco/doctor.js",
+    "check": "node automacoes/integracao/check.js",
+    "security:scan": "node automacoes/integracao/security-scan.js",
+    "lint": "npm run check",
+    "migrate": "node automacoes/banco/migrate.js",
+    "migrate:reset": "node automacoes/banco/migrate.js --reset",
+    "setup:db": "node automacoes/banco/setup-local.js",
+    "prepare:db": "npm run setup:db && npm run migrate:reset && npm run doctor",
+    "seed": "node automacoes/banco/seed.js",
+    "smoke": "node automacoes/qualidade/smoke.js",
+    "smoke:notificacoes": "node automacoes/qualidade/smoke-notificacoes.js",
+    "test:hydration": "node automacoes/qualidade/smoke-hydration.js",
+    "regression": "node automacoes/qualidade/regression.js",
+    "doctor:notificacoes": "node automacoes/qualidade/doctor-notificacoes.js",
+    "admin:promote": "node automacoes/banco/promover-admin.js",
+    "test:smoke": "node automacoes/qualidade/smoke.js",
+    "test:regression": "node automacoes/qualidade/regression.js",
+    "verify:local": "npm run security:scan && npm run check && npm run migrate:reset && npm run doctor && npm run smoke && npm run smoke:notificacoes && npm run test:hydration && npm run regression"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "json2csv": "^6.0.0-alpha.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.20.0",
+    "nodemailer": "^8.0.4",
+    "pdfkit": "^0.17.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

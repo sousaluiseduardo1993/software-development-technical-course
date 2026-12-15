@@ -1,0 +1,41 @@
+.professionalCard {
+  position: relative;
+  border: var(--surface-border);
+  background: var(--gradient-surface-base);
+  display: flex;
+}
+
+.professionalCard::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 108px;
+  background: linear-gradient(180deg, rgba(238, 228, 210, 0.34) 0%, rgba(255, 253, 248, 0) 100%);
+}
+
+.cardContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.contentStack {
+  width: 100%;
+}
+
+.avatar {
+  margin-inline: auto;
+}
+
+.textContent {
+  width: 100%;
+  max-width: 36ch;
+}
+
+.specialtyChip {
+  width: fit-content;
+  font-weight: 700;
+  margin-inline: auto;
+}

@@ -1,0 +1,28 @@
+.footer {
+  padding-top: 48px;
+  padding-bottom: 40px;
+  border-top: 1px solid var(--color-divider-strong);
+  background: linear-gradient(180deg, rgba(250, 246, 239, 0.58) 0%, rgba(255, 253, 248, 0.94) 100%);
+}
+
+.infoWrap {
+  max-width: 620px;
+}
+
+.title {
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.socialButton {
+  border: var(--surface-border);
+  border-radius: 14px;
+  background-color: var(--surface-bg);
+  color: var(--color-primary-dark);
+  box-shadow: var(--shadow-soft);
+}
+
+.socialButton:hover {
+  background-color: rgba(238, 228, 210, 0.44);
+  color: var(--color-primary-dark);
+}

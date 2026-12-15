@@ -1,0 +1,4 @@
+ALTER TABLE `orders`
+  MODIFY `city` VARCHAR(191) NULL,
+  MODIFY `state` VARCHAR(191) NULL,
+  MODIFY `zip_code` VARCHAR(191) NULL;

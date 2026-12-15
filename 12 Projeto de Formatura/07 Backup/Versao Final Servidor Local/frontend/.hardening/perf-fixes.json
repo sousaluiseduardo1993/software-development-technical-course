@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifact": "PerfFixReport",
+  "runId": "run_1776342870344_0b1nc2",
+  "generatedAt": "2026-04-16T12:38:10.030Z",
+  "fixes": [],
+  "hotspotsEvaluated": [
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 189,
+      "issue": "prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 202,
+      "issue": "prop instavel \"direction\" em <FilterBar> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 265,
+      "issue": "prop instavel \"onSelectedIdsChange\" em <ResponsiveTable> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 269,
+      "issue": "prop instavel \"renderMobileCard\" em <ResponsiveTable> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 313,
+      "issue": "prop instavel \"direction\" em <ActionBar> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 316,
+      "issue": "prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 323,
+      "issue": "prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 330,
+      "issue": "prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 337,
+      "issue": "prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/admin/components/AdminUsersTab.tsx",
+      "line": 344,
+      "issue": "prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=10)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 107,
+      "issue": "prop instavel \"direction\" em <AppStack> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 110,
+      "issue": "prop instavel \"alignItems\" em <AppStack> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 115,
+      "issue": "prop instavel \"onClick\" em <ForgotPasswordButton> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 142,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 153,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 161,
+      "issue": "prop instavel \"onClose\" em <FormDialog> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 165,
+      "issue": "prop instavel \"dialogProps\" em <FormDialog> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 171,
+      "issue": "prop instavel \"onClick\" em <AppButton> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/features/auth/components/forms/LoginForm.tsx",
+      "line": 200,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    },
+    {
+      "file": "src/shared/ui/dashboard/EntityFormDialog.tsx",
+      "line": 90,
+      "issue": "prop instavel \"onChange\" em <AppInput> (heuristica, arquivo=9)",
+      "status": "skipped",
+      "reasonCode": "SKIPPED_NO_EVIDENCE",
+      "reason": "Nenhuma evidencia de memoizacao localizada; regra impede otimizacao preventiva."
+    }
+  ],
+  "summary": {
+    "totalHotspots": 20,
+    "fixedHotspots": 0,
+    "skippedHotspots": 20
+  }
+}

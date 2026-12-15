@@ -1,0 +1,693 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "run_1776342870344_0b1nc2",
+  "previousRunId": "run_1776340633793_sdv5jx",
+  "startedAt": "2026-04-16T12:34:30.350Z",
+  "completedAt": "2026-04-16T12:43:20.417Z",
+  "lastUpdatedAt": "2026-04-16T12:43:20.417Z",
+  "maxAttempts": 5,
+  "status": "completed",
+  "currentPhaseId": null,
+  "phases": [
+    {
+      "id": 0,
+      "name": "Structural Audit",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:34:30.362Z",
+      "completedAt": "2026-04-16T12:35:15.497Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:34:30.362Z",
+          "completedAt": "2026-04-16T12:35:15.497Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run hardening:audit",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 45114,
+              "startedAt": "2026-04-16T12:34:30.370Z",
+              "endedAt": "2026-04-16T12:35:15.484Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Quality Gates",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:35:15.511Z",
+      "completedAt": "2026-04-16T12:38:09.814Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:35:15.511Z",
+          "completedAt": "2026-04-16T12:38:09.814Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run typecheck",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 16391,
+              "startedAt": "2026-04-16T12:35:15.525Z",
+              "endedAt": "2026-04-16T12:35:31.916Z"
+            },
+            {
+              "command": "npm.cmd run lint",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 24923,
+              "startedAt": "2026-04-16T12:35:31.932Z",
+              "endedAt": "2026-04-16T12:35:56.855Z"
+            },
+            {
+              "command": "npm.cmd run test",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 39867,
+              "startedAt": "2026-04-16T12:35:56.866Z",
+              "endedAt": "2026-04-16T12:36:36.733Z"
+            },
+            {
+              "command": "npm.cmd run build",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 9229,
+              "startedAt": "2026-04-16T12:36:36.744Z",
+              "endedAt": "2026-04-16T12:36:45.973Z"
+            },
+            {
+              "command": "npm.cmd run typecheck",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 15632,
+              "startedAt": "2026-04-16T12:36:45.984Z",
+              "endedAt": "2026-04-16T12:37:01.616Z"
+            },
+            {
+              "command": "npm.cmd run lint",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 21937,
+              "startedAt": "2026-04-16T12:37:01.626Z",
+              "endedAt": "2026-04-16T12:37:23.563Z"
+            },
+            {
+              "command": "npm.cmd run test",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 38420,
+              "startedAt": "2026-04-16T12:37:23.574Z",
+              "endedAt": "2026-04-16T12:38:01.994Z"
+            },
+            {
+              "command": "npm.cmd run build",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 7799,
+              "startedAt": "2026-04-16T12:38:02.004Z",
+              "endedAt": "2026-04-16T12:38:09.803Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Performance Evidence",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:09.832Z",
+      "completedAt": "2026-04-16T12:38:10.057Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:09.832Z",
+          "completedAt": "2026-04-16T12:38:10.057Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\collect-perf-fixes.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 197,
+              "startedAt": "2026-04-16T12:38:09.849Z",
+              "endedAt": "2026-04-16T12:38:10.046Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Route Code Splitting",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:10.067Z",
+      "completedAt": "2026-04-16T12:38:17.277Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:10.067Z",
+          "completedAt": "2026-04-16T12:38:17.277Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run build",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 7084,
+              "startedAt": "2026-04-16T12:38:10.076Z",
+              "endedAt": "2026-04-16T12:38:17.160Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-route-splitting.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 100,
+              "startedAt": "2026-04-16T12:38:17.168Z",
+              "endedAt": "2026-04-16T12:38:17.268Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Bundle Budget Enforced",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:17.286Z",
+      "completedAt": "2026-04-16T12:38:25.063Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:17.286Z",
+          "completedAt": "2026-04-16T12:38:25.063Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run build",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 6940,
+              "startedAt": "2026-04-16T12:38:17.294Z",
+              "endedAt": "2026-04-16T12:38:24.234Z"
+            },
+            {
+              "command": "npm.cmd run bundle:enforce",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 813,
+              "startedAt": "2026-04-16T12:38:24.242Z",
+              "endedAt": "2026-04-16T12:38:25.055Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Deterministic State",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:25.073Z",
+      "completedAt": "2026-04-16T12:38:26.557Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:25.073Z",
+          "completedAt": "2026-04-16T12:38:26.557Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-deterministic-state.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 769,
+              "startedAt": "2026-04-16T12:38:25.082Z",
+              "endedAt": "2026-04-16T12:38:25.851Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-deterministic-state.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 688,
+              "startedAt": "2026-04-16T12:38:25.859Z",
+              "endedAt": "2026-04-16T12:38:26.547Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "API Layer Standard",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:26.566Z",
+      "completedAt": "2026-04-16T12:38:27.251Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:26.566Z",
+          "completedAt": "2026-04-16T12:38:27.251Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-api-layer.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 300,
+              "startedAt": "2026-04-16T12:38:26.575Z",
+              "endedAt": "2026-04-16T12:38:26.875Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-api-layer.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 351,
+              "startedAt": "2026-04-16T12:38:26.887Z",
+              "endedAt": "2026-04-16T12:38:27.238Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "UI State System",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:27.260Z",
+      "completedAt": "2026-04-16T12:38:27.621Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:27.260Z",
+          "completedAt": "2026-04-16T12:38:27.621Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-ui-state-system.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 180,
+              "startedAt": "2026-04-16T12:38:27.271Z",
+              "endedAt": "2026-04-16T12:38:27.451Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-ui-state-system.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 152,
+              "startedAt": "2026-04-16T12:38:27.460Z",
+              "endedAt": "2026-04-16T12:38:27.612Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Design Consistency",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:27.628Z",
+      "completedAt": "2026-04-16T12:38:48.787Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:27.628Z",
+          "completedAt": "2026-04-16T12:38:48.787Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run lint",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 20878,
+              "startedAt": "2026-04-16T12:38:27.636Z",
+              "endedAt": "2026-04-16T12:38:48.514Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\scan-design-system-usage.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 254,
+              "startedAt": "2026-04-16T12:38:48.525Z",
+              "endedAt": "2026-04-16T12:38:48.779Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Responsive Validation",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:38:48.794Z",
+      "completedAt": "2026-04-16T12:39:47.659Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:38:48.794Z",
+          "completedAt": "2026-04-16T12:39:47.659Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run build",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 9184,
+              "startedAt": "2026-04-16T12:38:48.802Z",
+              "endedAt": "2026-04-16T12:38:57.986Z"
+            },
+            {
+              "command": "npm.cmd run hardening:responsive",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 49655,
+              "startedAt": "2026-04-16T12:38:57.994Z",
+              "endedAt": "2026-04-16T12:39:47.649Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Accessibility Critical",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:39:47.667Z",
+      "completedAt": "2026-04-16T12:40:10.691Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:39:47.667Z",
+          "completedAt": "2026-04-16T12:40:10.691Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run test -- src/tests/integration/hydration-goal-modal-a11y.test.tsx src/tests/integration/notification-prefs-a11y.test.tsx src/tests/integration/mobile-drawer-contract.test.tsx src/tests/integration/a11y-focus-visible-contract.test.tsx",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 15030,
+              "startedAt": "2026-04-16T12:39:47.674Z",
+              "endedAt": "2026-04-16T12:40:02.704Z"
+            },
+            {
+              "command": "npm.cmd run test -- src/tests/integration/hydration-goal-modal-a11y.test.tsx src/tests/integration/notification-prefs-a11y.test.tsx src/tests/integration/a11y-focus-visible-contract.test.tsx",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 7968,
+              "startedAt": "2026-04-16T12:40:02.713Z",
+              "endedAt": "2026-04-16T12:40:10.681Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Automated Cleanup",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:40:10.699Z",
+      "completedAt": "2026-04-16T12:40:11.495Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:40:10.699Z",
+          "completedAt": "2026-04-16T12:40:11.496Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-cleanup.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 540,
+              "startedAt": "2026-04-16T12:40:10.707Z",
+              "endedAt": "2026-04-16T12:40:11.247Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\check-cleanup.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 232,
+              "startedAt": "2026-04-16T12:40:11.256Z",
+              "endedAt": "2026-04-16T12:40:11.488Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Design System Enforcement",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:40:11.503Z",
+      "completedAt": "2026-04-16T12:40:32.106Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:40:11.503Z",
+          "completedAt": "2026-04-16T12:40:32.106Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run lint",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 20320,
+              "startedAt": "2026-04-16T12:40:11.512Z",
+              "endedAt": "2026-04-16T12:40:31.832Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\scan-design-system-usage.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 256,
+              "startedAt": "2026-04-16T12:40:31.840Z",
+              "endedAt": "2026-04-16T12:40:32.096Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Automated Audit Scan",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:40:32.112Z",
+      "completedAt": "2026-04-16T12:41:09.685Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:40:32.112Z",
+          "completedAt": "2026-04-16T12:41:09.685Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run hardening:audit",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 37299,
+              "startedAt": "2026-04-16T12:40:32.120Z",
+              "endedAt": "2026-04-16T12:41:09.419Z"
+            },
+            {
+              "command": "node.exe C:\\Users\\luis34288836\\Desktop\\14042026\\frontend\\scripts\\scan-design-system-usage.js",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 248,
+              "startedAt": "2026-04-16T12:41:09.429Z",
+              "endedAt": "2026-04-16T12:41:09.677Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Critical Flow Tests",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:41:09.695Z",
+      "completedAt": "2026-04-16T12:41:35.853Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:41:09.694Z",
+          "completedAt": "2026-04-16T12:41:35.853Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run test -- src/tests/integration/login-form.test.tsx src/tests/integration/account-page-contract.test.tsx src/tests/integration/admin-users-critical-confirm.test.tsx",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 17292,
+              "startedAt": "2026-04-16T12:41:09.701Z",
+              "endedAt": "2026-04-16T12:41:26.993Z"
+            },
+            {
+              "command": "npm.cmd run test -- src/tests/integration/login-form.test.tsx src/tests/integration/account-page-contract.test.tsx",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 8841,
+              "startedAt": "2026-04-16T12:41:27.003Z",
+              "endedAt": "2026-04-16T12:41:35.844Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Stress Tests",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:41:35.863Z",
+      "completedAt": "2026-04-16T12:42:02.892Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:41:35.863Z",
+          "completedAt": "2026-04-16T12:42:02.892Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run hardening:stress",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 13561,
+              "startedAt": "2026-04-16T12:41:35.871Z",
+              "endedAt": "2026-04-16T12:41:49.432Z"
+            },
+            {
+              "command": "npm.cmd run hardening:stress",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 13443,
+              "startedAt": "2026-04-16T12:41:49.440Z",
+              "endedAt": "2026-04-16T12:42:02.883Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Final Responsive Checklist",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:42:02.900Z",
+      "completedAt": "2026-04-16T12:42:59.984Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:42:02.900Z",
+          "completedAt": "2026-04-16T12:42:59.984Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run build",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 8078,
+              "startedAt": "2026-04-16T12:42:02.906Z",
+              "endedAt": "2026-04-16T12:42:10.984Z"
+            },
+            {
+              "command": "npm.cmd run hardening:responsive",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 48980,
+              "startedAt": "2026-04-16T12:42:10.996Z",
+              "endedAt": "2026-04-16T12:42:59.976Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Final Component Contracts",
+      "status": "completed",
+      "attempts": 1,
+      "startedAt": "2026-04-16T12:42:59.992Z",
+      "completedAt": "2026-04-16T12:43:20.410Z",
+      "lastError": "",
+      "attemptLogs": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-04-16T12:42:59.992Z",
+          "completedAt": "2026-04-16T12:43:20.410Z",
+          "status": "completed",
+          "error": "",
+          "commands": [
+            {
+              "command": "npm.cmd run test -- src/tests/integration/shared-components-contract.test.tsx src/tests/integration/ui-system-action-button-guard.test.ts src/tests/integration/ui-system-components.test.tsx",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 13609,
+              "startedAt": "2026-04-16T12:43:00.000Z",
+              "endedAt": "2026-04-16T12:43:13.609Z"
+            },
+            {
+              "command": "npm.cmd run test -- src/tests/integration/shared-components-contract.test.tsx src/tests/integration/ui-system-components.test.tsx",
+              "cwd": "C:\\Users\\luis34288836\\Desktop\\14042026\\frontend",
+              "code": 0,
+              "durationMs": 6783,
+              "startedAt": "2026-04-16T12:43:13.619Z",
+              "endedAt": "2026-04-16T12:43:20.402Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

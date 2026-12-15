@@ -1,0 +1,52 @@
+.benefit-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.6rem;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+  border: 1px solid var(--color-border);
+}
+
+.benefit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(34, 26, 18, 0.16);
+}
+
+.benefit-card__icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(197, 123, 50, 0.22), rgba(184, 107, 73, 0.16));
+  color: var(--color-accent);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  font-family: var(--font-display);
+}
+
+.benefit-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.7rem;
+}
+
+.benefit-card p {
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.benefits-grid .benefit-card {
+  animation: cardLift 600ms ease both;
+}
+
+.benefits-grid .benefit-card:nth-child(2) {
+  animation-delay: 80ms;
+}
+
+.benefits-grid .benefit-card:nth-child(3) {
+  animation-delay: 140ms;
+}
+
+.benefits-grid .benefit-card:nth-child(4) {
+  animation-delay: 200ms;
+}
